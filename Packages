@@ -62,6 +62,22 @@ Size: 9230
 MD5sum: ff434bc31dffc7854a2d46b760e39c9b
 SHA256: 2162b670a351ced8de47151326b109279afe434d4d35fef7180be125835ee0aa
 
+Package: com.appleboy.siriclasica
+Name: Siri Clásica
+Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y el sonido clásico al abrirla.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.7.0
+Installed-Size: 108
+Filename: ./debs/com.appleboy.siriclasica_0.7.0_iphoneos-arm64.deb
+Size: 11466
+MD5sum: 15fcf948250ba36fe6471cefefc1f62a
+SHA256: d47efbc14268de719b9b4fcea9a67f125af82c7d43dbb6613a854eb71347c2fc
+
 Package: com.appleboy.tema11
 Name: Iconos 11
 Version: 0.1.1
