@@ -6,3 +6,11 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: La repo de Apple Boy
+MD5Sum:
+ d724793bfd960a76b34e05c83cb6a032 559 Packages
+ 44854149a13399686d83a368dbeb9ba7 393 Packages.gz
+ b2d992380af07fdf52db68ad93036fad 441 Packages.bz2
+SHA256:
+ c90ea31c6c518e11250c6c40b22f0a6f657c625784db2ee46eeac92c435d71bc 559 Packages
+ 3fe831f3f8c723ac43664655fed7c6863f3c2607b63e49c1e0e540abe95ae9d2 393 Packages.gz
+ 07bf6404d5f6602fc6fbaab7f7166160c25b5917ebe96440801f0a37b0dfcea0 441 Packages.bz2
