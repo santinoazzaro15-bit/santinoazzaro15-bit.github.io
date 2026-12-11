@@ -75,3 +75,17 @@ Size: 203904
 MD5sum: b7b65b4fd01d52f3676c819b6827ebbe
 SHA256: 31ffaf40d3bccef4863684375564226e9cda103de94835fa5bf9ffe635eb2ea9
 
+Package: com.appleboy.tema11
+Name: Iconos 11
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Description: Tema de íconos con estilo iOS 11, dibujados para Apple Boy. Se aplica con SnowBoard.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Filename: ./debs/com.appleboy.tema11_0.2.0_iphoneos-arm64.deb
+Size: 205940
+MD5sum: 6beb814224464054ea6f9adbea3abd4f
+SHA256: a371283113083e58c9e2308869e05f84cd38bea7dc6b653c62c7e607d10dc89a
+
