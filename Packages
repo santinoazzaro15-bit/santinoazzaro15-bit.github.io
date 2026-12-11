@@ -1,3 +1,19 @@
+Package: com.appleboy.exhibicion
+Name: Modo Exhibición
+Description: Convierte tu iPhone o iPad en un equipo de exhibición: demo en loop cuando queda quieto, según tu modelo, con pantalla para probar Touch ID o Face ID. Se configura en Configuración.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 288
+Filename: ./debs/com.appleboy.exhibicion_0.1.0_iphoneos-arm64.deb
+Size: 86058
+MD5sum: 971046469923a0ea59e6162da90d78d5
+SHA256: c9c967be62205973353efa50b46730b74ec5845bdc57c2b7251fc4066511635a
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y el sonido clásico al abrirla.
