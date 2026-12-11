@@ -7,12 +7,12 @@ Section: Tweaks
 Depends: mobilesubstrate
 Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
 Architecture: iphoneos-arm64
-Version: 0.5.0
+Version: 0.5.1
 Installed-Size: 88
-Filename: ./debs/com.appleboy.siriclasica_0.5.0_iphoneos-arm64.deb
-Size: 7932
-MD5sum: 58bdb8e22480b9d348cbf60eb9fbc636
-SHA256: 216c73553b72d66b1594cba8dd536877a91e632ce2a2e07edbb11cda87b4fc02
+Filename: ./debs/com.appleboy.siriclasica_0.5.1_iphoneos-arm64.deb
+Size: 8354
+MD5sum: 71de269aba25b71955edcd4e987c84c6
+SHA256: 393c845fd7dee6adef1dfefc1b0106926feb8bffe30e3259e421f3e1e301efe1
 
 Package: com.appleboy.tema11
 Name: Iconos 11
