@@ -1,3 +1,19 @@
+Package: com.appleboy.11still
+Name: 11 Still
+Description: Que iOS 16 se vea lo más parecido posible a iOS 11: versión 11.0 en Información, listas clásicas de borde a borde, barras como en iOS 11, modo claro y el cartel de volumen cuadrado.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 92
+Filename: ./debs/com.appleboy.11still_0.1.0_iphoneos-arm64.deb
+Size: 8446
+MD5sum: f635ede720f122e56b070b6416d0d263
+SHA256: 74b0114317b34505d2df9498033751a860505226870bfb94a669afa422d79012
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
