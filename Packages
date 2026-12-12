@@ -46,6 +46,22 @@ Size: 4202
 MD5sum: d083de48e9f0b9f9ee98497d253ed2d1
 SHA256: 5bad12d192fac61730d508d6f1dc34ecdb88132dba55d359ace2f5198c6369a3
 
+Package: com.appleboy.notification11
+Name: Notification 11
+Description: Las notificaciones como en iOS 11: tarjeta blanca translúcida con esquinas redondeadas, ícono chico y nombre de la app en mayúsculas arriba, la hora a la derecha, título en negrita y el mensaje abajo. También cambia los avisos que bajan desde arriba.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 88
+Filename: ./debs/com.appleboy.notification11_0.1.0_iphoneos-arm64.deb
+Size: 7838
+MD5sum: 063aab7b05b3577583d3b4af62742d82
+SHA256: d88f670b71501ca5a43741ee3e3139af8e2a64cddf0a7eb32c010d234927211a
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
