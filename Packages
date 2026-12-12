@@ -14,6 +14,22 @@ Size: 8446
 MD5sum: f635ede720f122e56b070b6416d0d263
 SHA256: 74b0114317b34505d2df9498033751a860505226870bfb94a669afa422d79012
 
+Package: com.appleboy.center10
+Name: Center 10
+Description: El Centro de control como en iOS 10: tarjeta blanca con los cinco botones redondos, brillo, AirPlay, AirDrop, Night Shift, linterna, temporizador, calculadora y cámara. Deslizá a la izquierda para la música.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 128
+Filename: ./debs/com.appleboy.center10_0.1.0_iphoneos-arm64.deb
+Size: 23066
+MD5sum: fcb175c4d4d3dc39a45417949dadc6af
+SHA256: 91d8d89d67b827ca13837992f4fadade9f2ba7970845828917e1eed3ca2f8d09
+
 Package: com.appleboy.code10
 Name: Code 10
 Description: La pantalla de código como en iOS 10: los números en círculos con borde finito y "Introducir código" arriba.
