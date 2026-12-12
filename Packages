@@ -30,3 +30,19 @@ Size: 104626
 MD5sum: f7c581612a78c618fd52c07c9b2a9ad6
 SHA256: 6a4c7a607dc489306d7c6545fd9759fb694817758c824aab30e60930116c9490
 
+Package: com.appleboy.slidetounlock10
+Name: Slide to Unlock 10
+Description: Vuelve "deslizar para desbloquear" a la pantalla bloqueada, con la flechita y el brillo que se mueve. Deslizalo a la derecha para desbloquear (si tenés código, te lo pide).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 92
+Filename: ./debs/com.appleboy.slidetounlock10_0.1.0_iphoneos-arm64.deb
+Size: 8414
+MD5sum: 4e2ff26f22949ca24e76e1f59168aab8
+SHA256: 3df67e45241c8bc5ab11580c0efb76525fb420d85747254f60957eb427ff0cc9
+
