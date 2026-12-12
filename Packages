@@ -78,6 +78,22 @@ Size: 19218
 MD5sum: 8b4aa2524e70fe1469a69d3f1c80c73b
 SHA256: adef3bf3748c68253cf1f62fdf65a9e79314f529e23b08854518f6993205f298
 
+Package: com.appleboy.island16
+Name: Island 16
+Description: This update, 2.0, includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/island16.png
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 280
+Filename: ./debs/com.appleboy.island16_2.0_iphoneos-arm64.deb
+Size: 45898
+MD5sum: a6af7b750948a22eaec1cfe1569a882a
+SHA256: e858f362626a02279413db81ecac4364e5ed89f2cee79796a57cf0da7201c1c5
+
 Package: com.appleboy.notification10
 Name: Notification 10
 Description: Las notificaciones con el diseño de iOS 10: tarjetas claras de vidrio, franja de arriba con el ícono, el NOMBRE DE LA APP y la hora ("ahora", "hace 5 min"), y abajo el título en negrita y el texto. Anda en la pantalla bloqueada, el centro de notificaciones y los avisos de arriba.
