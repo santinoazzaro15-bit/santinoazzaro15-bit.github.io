@@ -14,6 +14,22 @@ Size: 8446
 MD5sum: f635ede720f122e56b070b6416d0d263
 SHA256: 74b0114317b34505d2df9498033751a860505226870bfb94a669afa422d79012
 
+Package: com.appleboy.code10
+Name: Code 10
+Description: La pantalla de código como en iOS 10: los números en círculos con borde finito y "Introducir código" arriba.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 88
+Filename: ./debs/com.appleboy.code10_0.1.0_iphoneos-arm64.deb
+Size: 4202
+MD5sum: d083de48e9f0b9f9ee98497d253ed2d1
+SHA256: 5bad12d192fac61730d508d6f1dc34ecdb88132dba55d359ace2f5198c6369a3
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
