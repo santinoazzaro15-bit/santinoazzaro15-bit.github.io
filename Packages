@@ -63,6 +63,22 @@ Size: 4202
 MD5sum: d083de48e9f0b9f9ee98497d253ed2d1
 SHA256: 5bad12d192fac61730d508d6f1dc34ecdb88132dba55d359ace2f5198c6369a3
 
+Package: com.appleboy.glass28
+Name: Glass 28
+Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/glass28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 212
+Filename: ./debs/com.appleboy.glass28_0.1.0_iphoneos-arm64.deb
+Size: 23926
+MD5sum: fc39cdb39a818c3874eec9fc262a2002
+SHA256: 716e00d0acf28c6b06adacb90527088712d52c541d87440936ba302c2ba0dc98
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
