@@ -46,6 +46,22 @@ Size: 4202
 MD5sum: d083de48e9f0b9f9ee98497d253ed2d1
 SHA256: 5bad12d192fac61730d508d6f1dc34ecdb88132dba55d359ace2f5198c6369a3
 
+Package: com.appleboy.notification10
+Name: Notification 10
+Description: Las notificaciones con el diseño de iOS 10: tarjetas claras de vidrio, franja de arriba con el ícono, el NOMBRE DE LA APP y la hora ("ahora", "hace 5 min"), y abajo el título en negrita y el texto. Anda en la pantalla bloqueada, el centro de notificaciones y los avisos de arriba.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 92
+Filename: ./debs/com.appleboy.notification10_0.1.0_iphoneos-arm64.deb
+Size: 9778
+MD5sum: ec237aa6117e433d6df691164252d8fe
+SHA256: 5b1011ee7151e8857e75d3efc3aceb5d5ac0525a74b1f3a2a391da0128e6df96
+
 Package: com.appleboy.notification11
 Name: Notification 11
 Description: Las notificaciones como en iOS 11: tarjeta blanca translúcida con esquinas redondeadas, ícono chico y nombre de la app en mayúsculas arriba, la hora a la derecha, título en negrita y el mensaje abajo. También cambia los avisos que bajan desde arriba.
