@@ -272,3 +272,19 @@ Size: 1842852
 MD5sum: 6c5af8f5511bf87b149c96637a038405
 SHA256: 317a9f74df8784608d4f1984001d0d7afc0a186e12af1bd7fa583caa30456f34
 
+Package: com.appleboy.tendies28
+Name: Tendies 28
+Description: Agrega la colección "Tendies 28" en el personalizador de fondos, arriba de Destacados y de Colecciones, con 6 fondos propios dibujados por Apple Boy. En Configuración podés mostrar u ocultar el fondo de iOS 16. 1.5: ya no entra en Safe Mode y no tapa los circulitos.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/tendies28.png
+Architecture: iphoneos-arm64
+Version: 1.5
+Installed-Size: 2332
+Filename: ./debs/com.appleboy.tendies28_1.5_iphoneos-arm64.deb
+Size: 1845172
+MD5sum: 7b5df477f20e2dfdc8675b1565445596
+SHA256: 0813a96a5c3338dc3a854fca3e2dcfa9b474381cef3592bda9806db5abfaba8e
+
