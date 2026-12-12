@@ -128,6 +128,23 @@ Size: 34002
 MD5sum: a346c48096d806a152cd5502acca5d5f
 SHA256: 8dac44d3d68f099a674f61ac9df8c29d2b2a8e274c857430387736cbfe5a4ecb
 
+Package: com.appleboy.siritexter
+Name: Siri Texter
+Description: Doble toque en la parte trasera, el botón Home, el de volumen o el de encendido, y aparece una caja para escribirle a Siri. Siri normal sigue igual. Diseño propio de Apple Boy para iOS 16. Se configura en Configuración.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.siriglowenabler
+Icon: https://santinoazzaro15-bit.github.io/icons/siritexter.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 204
+Filename: ./debs/com.appleboy.siritexter_0.1.0_iphoneos-arm64.deb
+Size: 24378
+MD5sum: 455d00fc5be70ec79893f13a49876364
+SHA256: e2a47c7665a77023f01e2efadad5110ee85100750538e1074f7a1e7c28085f57
+
 Package: com.appleboy.slidetounlock10
 Name: Slide to Unlock 10
 Description: Vuelve "deslizar para desbloquear" a la pantalla bloqueada, con la flechita y el brillo que se mueve. Deslizalo a la derecha para desbloquear (si tenés código, te lo pide).
