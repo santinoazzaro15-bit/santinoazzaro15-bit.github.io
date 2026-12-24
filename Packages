@@ -758,6 +758,22 @@ Size: 137496
 MD5sum: 6dab0d07faf2254c5f6e8d3bccc6d596
 SHA256: 3e449047fde303400e009f594ad5656ac4e56d7bc0cd0c305e2853c6f43952ab
 
+Package: com.appleboy.siri28animation
+Name: Siri 28 Animation
+Description: Siri con el círculo de siempre abajo y un cartel grande de vidrio con lo que decís y lo que te contesta. El círculo se queda: lo tocás y le volvés a hablar, o tocás Escribir. En Configuración → Siri 28 Animation: elegir Siri normal, Siri AI, Claude, ChatGPT o Gemini (con tu API key), tres animaciones, y vidrio que se puede teñir, desteñir o apagar. Se puede sincronizar con Island Pro: tirás la isla para abajo y sale un buscador de Siri. Dibujos propios de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/siri28animation.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 400
+Filename: ./debs/com.appleboy.siri28animation_0.1.0_iphoneos-arm64.deb
+Size: 120458
+MD5sum: dec57ff730ef30a3ff6df4d74c1f1b45
+SHA256: ff47c68382c025a22c720c295e18d129c72859e206d4032a2fbb5cc3d4191a8f
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
