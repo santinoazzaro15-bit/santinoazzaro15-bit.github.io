@@ -63,6 +63,22 @@ Size: 54486
 MD5sum: 7dee8c5e8a5505e4023847f2f8c8cb2a
 SHA256: 2d86ea9753c164c6cdb8c2b3166204311dfdc2292a59b141a9ecdb2536449254
 
+Package: com.appleboy.demoloop
+Name: Demoloop
+Description: Una app que muestra un video en loop con el modelo de iPhone y el precio, como en la vidriera de un negocio. Si querés, se abre sola cada 45 segundos o cada el tiempo que elijas. Viene apagado. Todo se cambia adentro de la app. Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/demoloop.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 640
+Filename: ./debs/com.appleboy.demoloop_0.1.0_iphoneos-arm64.deb
+Size: 410310
+MD5sum: cff2eb0053322119b7909d795f791c17
+SHA256: 51e2fcebc19e5ea7ddcbd91c78c57aea0c46ffb23839dc71e62a7625d42baea7
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
