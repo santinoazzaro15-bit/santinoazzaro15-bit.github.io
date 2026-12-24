@@ -265,6 +265,20 @@ Size: 260212
 MD5sum: 3932bd3534ac40756c7c9dbb3ff563a1
 SHA256: a4a9c9a000f3103508e53bec5fa3e258f89e828655355721a2081ac49adbc80b
 
+Package: com.appleboy.iconssettings28
+Name: Icons Settings 28
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy para la lista de Configuración (Wi-Fi, Bluetooth, Face ID, Siri, General y más) con vidrio estilo iOS 27. Tema de SnowBoard: necesita la extensión Settings Icons activada.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/iconssettings28.png
+Filename: ./debs/com.appleboy.iconssettings28_0.2.0_iphoneos-arm64.deb
+Size: 265496
+MD5sum: 54dee377b5b3f121b5eb6d0358e348be
+SHA256: 81f4c27c3fe5254e687941f6a8858ef8797fd5cba54b3bebb9da43ef1fc8e10d
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
