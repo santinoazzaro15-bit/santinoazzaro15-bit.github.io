@@ -527,3 +527,19 @@ Size: 1166622
 MD5sum: 18a52e8adfe087a9eb7a7af13f14d683
 SHA256: a81adab3ed6a648f59c093246cdf2a6fac354acb0456ef9191c6c95653045c13
 
+Package: com.appleboy.tendies28
+Name: Tendies 28 (iOS 28)
+Description: Todo en uno: la sección "iOS 28" en Agregar fondo de pantalla con fondos propios que son tendies de verdad (editor de iOS con hora, widgets y modo claro, oscuro o automático) y la hora a medida: a la izquierda, al centro o a la derecha, arriba, en el medio o abajo, y del tamaño que quieras. También podés ocultar el fondo de iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/tendies28.png
+Architecture: iphoneos-arm64
+Version: 2.8
+Installed-Size: 2220
+Filename: ./debs/com.appleboy.tendies28_2.8_iphoneos-arm64.deb
+Size: 1225974
+MD5sum: a42827f07ccea1a20adb3b500b9969e3
+SHA256: ee5235682d22d367eb4483b15a54481c770f9e4995fe7070b6a37e8029eac6d1
+
