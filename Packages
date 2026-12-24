@@ -678,6 +678,22 @@ Size: 121764
 MD5sum: f16799dd4f149ce174a7b1f248b9f69d
 SHA256: d2d0b6798b10906daa72c41ea1c21983d8976e739fa21d2754dafd5cad14826d
 
+Package: com.appleboy.island16
+Name: Island Pro
+Description: Island Pro (before Island 16). This update, 4.1: Spotlight Siri, pull the island down to get a glass search bar to type or talk to Siri (switch in settings, off by default). 4.0: ChatGPT in ISLAND and Gemini in ISLAND, each with its own animation (own drawings, no brand logos) and its own API key; tap the name in the island to switch between Claude, ChatGPT and Gemini. 3.9: optional Face ID style animation (own drawing) that replaces the fingerprint when you use Touch ID. 3.8: AirDrop in the island, blue AirDrop-style icon (own drawing) when something arrives, tap to open it; blue icon with a white check when you send something. 3.7: Island ID removed (iOS does not let the Home Screen use the camera on this iPhone); the camera helper is gone too. 3.6.6: second Island ID camera fix, the Home Screen gets the same background camera access video calls use; the setup screen now says if the helper loaded. 3.6.5: the animation size slider also resizes the Island ID face animation and the setup screen. 3.6.4: Island ID camera fix: iOS cut the camera because the Home Screen counts as background; a small helper in the media service now lets only the Home Screen keep the camera on (experimental). 3.6.3: renamed to Island Pro; the Island ID setup island starts with the dark pill image. 3.6.2: new icon, camera permission guide and a Respring button at the bottom of the settings. 3.6.1: Island Pro section with on/off switch and a slider to make the animations smaller or bigger. 3.6: new Island Pro option, a smaller and narrower island. 3.5.1: fixes the Island ID setup camera (goes to the Home Screen first and shows why if the camera is blocked). 3.5: Island ID, unlock with your face using the front camera (up to 2 faces, set up inside Island 16 with turn left, right, up and down; not as secure as Face ID). Fingerprint and face animations only show when they are used. New Notch option with size, and position controls for the island and the notch. Low battery alerts at 20, 10, 5 and 1 % turn on Low Power Mode by themselves; alerts in the island are always on. 3.2: the fingerprint shows in the island as soon as you rest your finger on the lock screen (white if it matches, shakes if not). 3.1: island always on screen, lock and Touch ID fingerprint, screen recording dot with time, music art or note icon, flashlight brightness bar and Clock timer. 3.0.1: Siri fully inside the ISLAND (no white card below), Escribir only in Claude. 3.0: Siri answers inside the ISLAND, lock icon when locked, green dot for camera and yellow dot for microphone. Includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/island16.png
+Architecture: iphoneos-arm64
+Version: 4.1
+Installed-Size: 504
+Filename: ./debs/com.appleboy.island16_4.1_iphoneos-arm64.deb
+Size: 134254
+MD5sum: 71413c4176a1e78a31be4be118fcee3f
+SHA256: a1ee0093e9aa2d6ad32c61eb990789a659ff09cdff80fb008da23555c8772745
+
 Package: com.appleboy.islandid
 Name: Island ID
 Description: Unlock with your face using the front camera, with a green face on a black island (own drawing). Works with or without Island Pro and has its own section in Settings. Can also lock the apps you choose (App Store and others) until it sees your face. Up to 2 faces. Experimental: not as secure as Face ID, a photo can fool it. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
