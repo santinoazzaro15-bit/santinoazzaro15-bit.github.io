@@ -792,3 +792,19 @@ Size: 1228422
 MD5sum: 6ce55530b322cf65e6a5423e36ba8756
 SHA256: 7eded56d69f7ba5d977a06a76ec8b8dc38f00fc3d2cd73967d1576c9dbb85e2f
 
+Package: com.appleboy.tendiespro
+Name: Tendies Pro
+Description: Una app para poner archivos .tendies de fondo. Elegís el archivo, lo ves en movimiento con la hora y lo aplicás en la pantalla de bloqueo, en la de inicio o en las dos. Se puede volver al fondo de iOS cuando quieras. Los de video todavía no se pueden usar. Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/tendiespro.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 460
+Filename: ./debs/com.appleboy.tendiespro_0.1.0_iphoneos-arm64.deb
+Size: 198412
+MD5sum: 96e254ec0e75448c13619a2c0a31a823
+SHA256: 2f7245e7988d200487ed97a269f24714f36137d61e58d57989da45025258ad6c
+
