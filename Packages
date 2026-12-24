@@ -790,6 +790,22 @@ Size: 114050
 MD5sum: 2fa34ea89051a951583ae60c1c76477f
 SHA256: 28a85a1e265257c390152b4d82acb58515b72281c5ab68a1546fa2af466e30a3
 
+Package: com.appleboy.standby28
+Name: StandBy 28
+Description: Convierte el iPhone en un reloj de mesa cuando está bloqueado, cargando y apoyado de costado (en horizontal). Tres pantallas que se cambian deslizando: widgets, tus fotos y relojes (cinco estilos, mantené apretado para cambiar el color). De noche se pone rojo y baja el brillo. Se ajusta en Configuración → StandBy 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/standby28.png
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Installed-Size: 520
+Filename: ./debs/com.appleboy.standby28_0.1.1_iphoneos-arm64.deb
+Size: 115286
+MD5sum: 7723af24ebf52dd4bf5aca33202c81fb
+SHA256: e2a24961e29e8902a46e132b60c1bec5ea699657fe6a4fa8766aa803e61b12a7
+
 Package: com.appleboy.tendies28
 Name: Tendies 28
 Description: Agrega la colección "Tendies 28" arriba de todas en el personalizador de fondos, con 6 fondos propios dibujados por Apple Boy. En Configuración podés mostrar u ocultar el fondo de iOS 16 de la lista. Para iOS 16.
