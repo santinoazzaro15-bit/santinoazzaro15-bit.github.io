@@ -30,6 +30,23 @@ Size: 25368
 MD5sum: 473509b8ae2ef80734f04139e1edbdfe
 SHA256: 5e53cfa89b9a9478abfbc1113ec34ac3a85b8545e28dd2253235355ddd1fe2bf
 
+Package: com.appleboy.center28
+Name: Center 28
+Description: Centro de control de vidrio dibujado por Apple Boy: botones redondos, música, brillo y volumen en barras, Enfoque, y páginas de música y conexiones (deslizá hacia arriba o tocá los íconos de la derecha). Mantené apretado o tocá + para editar: quitá con −, arrastrá para mover y agregá con "Agregar un control". Se apaga en Configuración → Center 28. No lo instales junto con Center 10 ni Center 11.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.center10, com.appleboy.center11
+Icon: https://santinoazzaro15-bit.github.io/icons/center28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 276
+Filename: ./debs/com.appleboy.center28_0.1.0_iphoneos-arm64.deb
+Size: 54486
+MD5sum: 7dee8c5e8a5505e4023847f2f8c8cb2a
+SHA256: 2d86ea9753c164c6cdb8c2b3166204311dfdc2292a59b141a9ecdb2536449254
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
