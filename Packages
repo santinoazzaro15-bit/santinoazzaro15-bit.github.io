@@ -584,6 +584,22 @@ Size: 116414
 MD5sum: 7a8cf463b45e13588ccd2dbe5d9ff710
 SHA256: e4eddf5cce4cf2935a5370a3c03630109b7270b2964380dd57cd40d73294203a
 
+Package: com.appleboy.islandid
+Name: Island ID
+Description: Unlock with your face using the front camera, with a green face on a black island (own drawing). Works with or without Island Pro and has its own section in Settings. Can also lock the apps you choose (App Store and others) until it sees your face. Up to 2 faces. Experimental: not as secure as Face ID, a photo can fool it. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/islandid.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 372
+Filename: ./debs/com.appleboy.islandid_0.1.0_iphoneos-arm64.deb
+Size: 55668
+MD5sum: d7e344a6087ea60191275e7d243f60ff
+SHA256: 41b36f97d2ade1f7e564c7b61e16adf705788f15b74c4281bb4b1ee529c1ad16
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
