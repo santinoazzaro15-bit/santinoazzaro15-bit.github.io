@@ -30,6 +30,22 @@ Size: 23696
 MD5sum: 027b2b9e28ff975c24d4c305c59bdfca
 SHA256: f8ef661dfbf3e514959f4c401a4f2db095ea46b8ff8906482079c843e62f2155
 
+Package: com.appleboy.glass28
+Name: Glass 28
+Description: Vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, alertas, barras de las apps y el reloj de la pantalla bloqueada, con desenfoque, brillo y bordes de luz que se mueven al inclinar el iPhone. 0.2.0: reloj de vidrio, luz que se mueve, pestañas flotantes, ajuste de tinte (transparente o teñido) e ícono nuevo. Todo se prende y apaga en Configuración → Glass 28.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/glass28.png
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Installed-Size: 220
+Filename: ./debs/com.appleboy.glass28_0.2.1_iphoneos-arm64.deb
+Size: 23766
+MD5sum: e937b72f60ead52736d5e1bceecd0958
+SHA256: cbae1f194118baaabb96474ddb0979791159ff6e1d06167077ebd23422406185
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
