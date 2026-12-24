@@ -1,3 +1,19 @@
+Package: com.appleboy.buttons28
+Name: Buttons 28
+Description: Cuando apretás un botón del iPhone, el borde de la pantalla se hunde con un bulto negro animado justo al lado: volumen, botón lateral, silencio y también el botón de inicio. En Configuración → Buttons 28 lo prendés o apagás, lo corrés para un lado o para el otro, elegís el tamaño y podés activar "Liquid buttons" para que el bulto sea de vidrio líquido. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/buttons28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 224
+Filename: ./debs/com.appleboy.buttons28_0.1.0_iphoneos-arm64.deb
+Size: 25368
+MD5sum: 473509b8ae2ef80734f04139e1edbdfe
+SHA256: 5e53cfa89b9a9478abfbc1113ec34ac3a85b8545e28dd2253235355ddd1fe2bf
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
