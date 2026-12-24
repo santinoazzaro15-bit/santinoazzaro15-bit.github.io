@@ -207,6 +207,22 @@ Size: 50864
 MD5sum: 35be19e5887ca1195815422f470d796f
 SHA256: 817ff3984c55c731f1a1772e4a4e827716c577fb77d04714394750238b9c0836
 
+Package: com.appleboy.home28
+Name: 28 Home
+Description: Editor de íconos para la pantalla de inicio. Pasa cualquier paquete de íconos (Icons 28, otros temas de SnowBoard o los de siempre) a original, oscuro, transparente o del color que elijas, y hace las apps más grandes o más chiquitas, con o sin nombres. 0.2.2: pincel y tilde en la pantalla de inicio. Mantenela apretada y tocá el pincel → Personalizar, o mantené apretada una app y tocá Personalizar íconos. También está en Configuración → 28 Home. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/home28.png
+Architecture: iphoneos-arm64
+Version: 0.2.2
+Installed-Size: 268
+Filename: ./debs/com.appleboy.home28_0.2.2_iphoneos-arm64.deb
+Size: 51530
+MD5sum: 2da8475f3bac37a13ae5964817807c49
+SHA256: 666936f14088549cdaf8273c51b70fd98e383dc499ca4d62fde0a196f09542ee
+
 Package: com.appleboy.icons28
 Name: Icons 28
 Version: 0.1.0
