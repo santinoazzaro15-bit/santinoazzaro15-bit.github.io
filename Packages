@@ -648,40 +648,6 @@ Size: 104626
 MD5sum: f7c581612a78c618fd52c07c9b2a9ad6
 SHA256: 6a4c7a607dc489306d7c6545fd9759fb694817758c824aab30e60930116c9490
 
-Package: com.appleboy.siriglowenabler
-Name: Siri Glow Enabler
-Description: Un borde de luz de colores alrededor de la pantalla cuando hablás con Siri, la respuesta arriba en blanco y una caja para escribirle a Siri con doble toque. Diseño propio de Apple Boy para iOS 16. Se configura en Configuración.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.appleboy.siriclasica
-Icon: https://santinoazzaro15-bit.github.io/icons/siriglowenabler.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 240
-Filename: ./debs/com.appleboy.siriglowenabler_0.1.0_iphoneos-arm64.deb
-Size: 34002
-MD5sum: a346c48096d806a152cd5502acca5d5f
-SHA256: 8dac44d3d68f099a674f61ac9df8c29d2b2a8e274c857430387736cbfe5a4ecb
-
-Package: com.appleboy.siritexter
-Name: Siri Texter
-Description: Doble toque en la parte trasera, el botón Home, el de volumen o el de encendido, y aparece una caja para escribirle a Siri. Siri normal sigue igual. Diseño propio de Apple Boy para iOS 16. Se configura en Configuración.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.appleboy.siriglowenabler
-Icon: https://santinoazzaro15-bit.github.io/icons/siritexter.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 204
-Filename: ./debs/com.appleboy.siritexter_0.1.0_iphoneos-arm64.deb
-Size: 24378
-MD5sum: 455d00fc5be70ec79893f13a49876364
-SHA256: e2a47c7665a77023f01e2efadad5110ee85100750538e1074f7a1e7c28085f57
-
 Package: com.appleboy.tendies28
 Name: Tendies 28
 Description: Agrega la colección "Tendies 28" arriba de todas en el personalizador de fondos, con 6 fondos propios dibujados por Apple Boy. En Configuración podés mostrar u ocultar el fondo de iOS 16 de la lista. Para iOS 16.
