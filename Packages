@@ -1,3 +1,19 @@
+Package: com.appleboy.airdrop28
+Name: AirDrop 28
+Description: Una animación de colores cuando pasás algo por AirDrop. Al recibir, una onda de luz baja desde arriba, dobla la pantalla y trae la foto o las fotos; al enviar, las fotos salen volando hacia arriba. Con sonido y vibración. Solo aparece cuando se envía o se recibe por AirDrop. En Configuración → AirDrop 28: elegir enviar o recibir, sonido, vibración, doblar la pantalla, fuerza de los colores y botones para probarla. Animación y sonidos propios de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/airdrop28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 1216
+Filename: ./debs/com.appleboy.airdrop28_0.1.0_iphoneos-arm64.deb
+Size: 687138
+MD5sum: 0d0c00da042f1d3dc7c923cc9c96ea15
+SHA256: 232df56cb1a075d0a6638d953c480c711646d9ade1f537f5d3aaf84c6c179d01
+
 Package: com.appleboy.aod28
 Name: AoD 28
 Description: Pantalla siempre encendida para iPhones que no la traen. Al bloquear, la pantalla queda en negro con la hora y la fecha, con el brillo bajo. En Configuración → AoD 28: hora teñida, con color, de Liquid Glass o de Liquid Glass con color (paleta), fondo de pantalla, notificaciones, widgets, sincronizar con Island Pro, candado, música y animación. Un toque la despierta; mantener apretado apaga la pantalla del todo. En pantallas LCD gasta más batería que un iPhone con pantalla siempre encendida de fábrica. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
