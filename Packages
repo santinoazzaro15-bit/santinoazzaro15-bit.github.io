@@ -143,6 +143,20 @@ Size: 29366
 MD5sum: ae8ce617613f1f48ba0579e16670fdf3
 SHA256: 6f8f2384da030d044620acc248bd38dd77148d95a5b29b4acac50fdc16ff34e9
 
+Package: com.appleboy.icons28
+Name: Icons 28
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy con terminación de vidrio estilo iOS 27 (tema de SnowBoard). Trae además dos temas para el ícono de Siri: "Siri 28" y "Siri AI" (activá uno solo).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/icons28.png
+Filename: ./debs/com.appleboy.icons28_0.1.0_iphoneos-arm64.deb
+Size: 478436
+MD5sum: 642e6acd84aa77ac6da9cf7d2c6d3b17
+SHA256: 52999c9fa3406491a26ef9d7ab85ef3d481eb0074152e3899f50ef0f4583bfe5
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
