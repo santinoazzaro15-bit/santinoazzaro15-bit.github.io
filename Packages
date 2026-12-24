@@ -279,6 +279,22 @@ Size: 265496
 MD5sum: 54dee377b5b3f121b5eb6d0358e348be
 SHA256: 81f4c27c3fe5254e687941f6a8858ef8797fd5cba54b3bebb9da43ef1fc8e10d
 
+Package: com.appleboy.interfaz28
+Name: Interfaz 28
+Description: La interfaz de las apps con estilo iOS 28: interruptores anchos, deslizadores con perilla ovalada, botones de vidrio en la barra de arriba, pestañas flotantes, listas más redondeadas, carteles y menús con botones ovalados. No cambia los íconos. Cada parte se prende y apaga en Configuración → Interfaz 28. Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/interfaz28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 224
+Filename: ./debs/com.appleboy.interfaz28_0.1.0_iphoneos-arm64.deb
+Size: 25716
+MD5sum: a8c32391e73258e21be7c317af517b36
+SHA256: 8fe69f1dc49fb063ff8eb5f5fd3ffe249650590d0a17cb6b1bb97ab95a17e851
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
