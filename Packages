@@ -14,55 +14,6 @@ Size: 8446
 MD5sum: f635ede720f122e56b070b6416d0d263
 SHA256: 74b0114317b34505d2df9498033751a860505226870bfb94a669afa422d79012
 
-Package: com.appleboy.center10
-Name: Center 10
-Description: El Centro de control como en iOS 10: tarjeta blanca con los cinco botones redondos, brillo, AirPlay, AirDrop, Night Shift, linterna, temporizador, calculadora y cámara. Deslizá a la izquierda para la música.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 128
-Filename: ./debs/com.appleboy.center10_0.1.0_iphoneos-arm64.deb
-Size: 23066
-MD5sum: fcb175c4d4d3dc39a45417949dadc6af
-SHA256: 91d8d89d67b827ca13837992f4fadade9f2ba7970845828917e1eed3ca2f8d09
-
-Package: com.appleboy.center11
-Name: Center 11
-Description: El Centro de control como en iOS 11: fondo desenfocado, cuadro de conexiones con modo avión, datos, Wi-Fi y Bluetooth, música, rotación, No molestar, brillo y volumen en barras, Duplicar pantalla, linterna, temporizador, calculadora y cámara. No lo instales junto con Center 10.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Conflicts: com.appleboy.center10
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 128
-Filename: ./debs/com.appleboy.center11_0.1.0_iphoneos-arm64.deb
-Size: 22986
-MD5sum: a163740f02993dbb6f2b3790cbc545f9
-SHA256: fa5eb265563d0c7ab35b192a64f650eb51caf467164d4bac4745b9945262bc3e
-
-Package: com.appleboy.code10
-Name: Code 10
-Description: La pantalla de código como en iOS 10: los números en círculos con borde finito y "Introducir código" arriba.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 88
-Filename: ./debs/com.appleboy.code10_0.1.0_iphoneos-arm64.deb
-Size: 4202
-MD5sum: d083de48e9f0b9f9ee98497d253ed2d1
-SHA256: 5bad12d192fac61730d508d6f1dc34ecdb88132dba55d359ace2f5198c6369a3
-
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
@@ -334,38 +285,6 @@ Size: 92224
 MD5sum: 7e274081902d34bf6db57b7110ac9e90
 SHA256: f96512b71ded8099e352396d3229857452a12f1572daaf9626ce969bb2933bbe
 
-Package: com.appleboy.notification10
-Name: Notification 10
-Description: Las notificaciones con el diseño de iOS 10: tarjetas claras de vidrio, franja de arriba con el ícono, el NOMBRE DE LA APP y la hora ("ahora", "hace 5 min"), y abajo el título en negrita y el texto. Anda en la pantalla bloqueada, el centro de notificaciones y los avisos de arriba.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 92
-Filename: ./debs/com.appleboy.notification10_0.1.0_iphoneos-arm64.deb
-Size: 9778
-MD5sum: ec237aa6117e433d6df691164252d8fe
-SHA256: 5b1011ee7151e8857e75d3efc3aceb5d5ac0525a74b1f3a2a391da0128e6df96
-
-Package: com.appleboy.notification11
-Name: Notification 11
-Description: Las notificaciones como en iOS 11: tarjeta blanca translúcida con esquinas redondeadas, ícono chico y nombre de la app en mayúsculas arriba, la hora a la derecha, título en negrita y el mensaje abajo. También cambia los avisos que bajan desde arriba.
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 88
-Filename: ./debs/com.appleboy.notification11_0.1.0_iphoneos-arm64.deb
-Size: 7838
-MD5sum: 063aab7b05b3577583d3b4af62742d82
-SHA256: d88f670b71501ca5a43741ee3e3139af8e2a64cddf0a7eb32c010d234927211a
-
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
@@ -415,22 +334,6 @@ Filename: ./debs/com.appleboy.siritexter_0.1.0_iphoneos-arm64.deb
 Size: 24378
 MD5sum: 455d00fc5be70ec79893f13a49876364
 SHA256: e2a47c7665a77023f01e2efadad5110ee85100750538e1074f7a1e7c28085f57
-
-Package: com.appleboy.slidetounlock10
-Name: Slide to Unlock 10
-Description: Vuelve "deslizar para desbloquear" a la pantalla bloqueada, con la flechita y el brillo que se mueve. Deslizalo a la derecha para desbloquear (si tenés código, te lo pide).
-Maintainer: Apple Boy
-Author: Apple Boy
-Section: Tweaks
-Depends: mobilesubstrate
-Icon: https://santinoazzaro15-bit.github.io/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 92
-Filename: ./debs/com.appleboy.slidetounlock10_0.1.0_iphoneos-arm64.deb
-Size: 8414
-MD5sum: 4e2ff26f22949ca24e76e1f59168aab8
-SHA256: 3df67e45241c8bc5ab11580c0efb76525fb420d85747254f60957eb427ff0cc9
 
 Package: com.appleboy.tendies28
 Name: Tendies 28
