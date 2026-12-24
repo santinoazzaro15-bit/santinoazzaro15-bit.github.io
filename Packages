@@ -206,6 +206,22 @@ Size: 67984
 MD5sum: 006de147b3e4c0c0bc1e9fba5163c7aa
 SHA256: edd7c77d7595c0c7eefc84dbb011545b211c9b0f725bb66b67ecb66134c7fa5e
 
+Package: com.appleboy.island16
+Name: Island 16
+Description: This update, 3.5: Island ID, unlock with your face using the front camera (up to 2 faces, set up inside Island 16 with turn left, right, up and down; not as secure as Face ID). Fingerprint and face animations only show when they are used. New Notch option with size, and position controls for the island and the notch. Low battery alerts at 20, 10, 5 and 1 % turn on Low Power Mode by themselves; alerts in the island are always on. 3.2: the fingerprint shows in the island as soon as you rest your finger on the lock screen (white if it matches, shakes if not). 3.1: island always on screen, lock and Touch ID fingerprint, screen recording dot with time, music art or note icon, flashlight brightness bar and Clock timer. 3.0.1: Siri fully inside the ISLAND (no white card below), Escribir only in Claude. 3.0: Siri answers inside the ISLAND, lock icon when locked, green dot for camera and yellow dot for microphone. Includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/island16.png
+Architecture: iphoneos-arm64
+Version: 3.5
+Installed-Size: 416
+Filename: ./debs/com.appleboy.island16_3.5_iphoneos-arm64.deb
+Size: 90304
+MD5sum: 3d1fc5c23432fe93b395b593a7d2a098
+SHA256: 7e52ec10ec9d50bb6c22dfcf3a750db79c3b68fc343a78645815cc0041667e4f
+
 Package: com.appleboy.notification10
 Name: Notification 10
 Description: Las notificaciones con el diseño de iOS 10: tarjetas claras de vidrio, franja de arriba con el ícono, el NOMBRE DE LA APP y la hora ("ahora", "hace 5 min"), y abajo el título en negrita y el texto. Anda en la pantalla bloqueada, el centro de notificaciones y los avisos de arriba.
