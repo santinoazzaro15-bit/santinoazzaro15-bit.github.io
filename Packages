@@ -30,6 +30,22 @@ Size: 53462
 MD5sum: 50fccf471a6917c7b5b19ff641ab236e
 SHA256: 91f796871f7f926a44644bd45a4462edaf7867b83042f697aea72df2d9a477e9
 
+Package: com.appleboy.aod28
+Name: AoD 28
+Description: 0.2.0: vista previa en Configuración, letra, tamaño y lugar de la hora, batería y próxima alarma, brillo automático, se apaga boca abajo o de noche, y se lleva bien con Island ID y StandBy 28. Pantalla siempre encendida para iPhones que no la traen. Al bloquear, la pantalla queda en negro con la hora y la fecha, con el brillo bajo. En Configuración → AoD 28: hora teñida, con color, de Liquid Glass o de Liquid Glass con color (paleta), fondo de pantalla, notificaciones, widgets, sincronizar con Island Pro, candado, música y animación. Un toque la despierta; mantener apretado apaga la pantalla del todo. En pantallas LCD gasta más batería que un iPhone con pantalla siempre encendida de fábrica. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/aod28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 324
+Filename: ./debs/com.appleboy.aod28_0.2.0_iphoneos-arm64.deb
+Size: 68952
+MD5sum: a549a402644c52136a5932e832617363
+SHA256: 26767cdb4ba762f230f4a7172c263b0de64f24772d2bf95c9f7fb5c78c2e985a
+
 Package: com.appleboy.buttons28
 Name: Buttons 28
 Description: Cuando apretás un botón del iPhone, el borde de la pantalla se hunde con un bulto negro animado justo al lado: volumen, botón lateral, silencio y también el botón de inicio. En Configuración → Buttons 28 lo prendés o apagás, lo corrés para un lado o para el otro, elegís el tamaño y podés activar "Liquid buttons" para que el bulto sea de vidrio líquido. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
