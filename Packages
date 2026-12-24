@@ -632,6 +632,22 @@ Size: 134280
 MD5sum: 32992f299128366f9329abe4e5af28bd
 SHA256: f191c44bf14766d25616dc1bd9e32ddcf06a47a50e6e29d6649a2d2a408b743e
 
+Package: com.appleboy.siri28
+Name: Siri 28
+Description: Un chat con inteligencia artificial, para escribir o hablar en vivo. Cinco opciones: Siri normal, Siri AI, Claude, Gemini y ChatGPT. Siri contesta adentro del chat: no aparece en la isla. Con modo claro y oscuro. Para Claude, Gemini y ChatGPT hace falta poner tu propia API key adentro de la app. Diseño propio de Apple Boy (no es de Apple, Anthropic, Google ni OpenAI). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/siri28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 396
+Filename: ./debs/com.appleboy.siri28_0.2.0_iphoneos-arm64.deb
+Size: 136886
+MD5sum: 3d8f0810224a3ddcf6169ddb0923ec4b
+SHA256: 9038375e6dc627022fbbe49db2a91504a07bf4ef99f26e49f383e69baa0e88f9
+
 Package: com.appleboy.siriclasica
 Name: Siri Clásica
 Description: Siri con el estilo de iOS 11: pantalla completa, onda de sonido y un sonido de inicio propio.
