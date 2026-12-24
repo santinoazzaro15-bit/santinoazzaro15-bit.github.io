@@ -190,6 +190,22 @@ Size: 66726
 MD5sum: c10e24d489b7f4cddfd9496a8fa14034
 SHA256: dbb3d2014eccb4b841456ea8bb3347c9d647e8157fbd0ad308c63b98155a5244
 
+Package: com.appleboy.island16
+Name: Island 16
+Description: This update, 3.2: the fingerprint shows in the island as soon as you rest your finger on the lock screen (white if it matches, shakes if not). 3.1: island always on screen, lock and Touch ID fingerprint, screen recording dot with time, music art or note icon, flashlight brightness bar and Clock timer. 3.0.1: Siri fully inside the ISLAND (no white card below), Escribir only in Claude. 3.0: Siri answers inside the ISLAND, lock icon when locked, green dot for camera and yellow dot for microphone. Includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/island16.png
+Architecture: iphoneos-arm64
+Version: 3.2
+Installed-Size: 344
+Filename: ./debs/com.appleboy.island16_3.2_iphoneos-arm64.deb
+Size: 67984
+MD5sum: 006de147b3e4c0c0bc1e9fba5163c7aa
+SHA256: edd7c77d7595c0c7eefc84dbb011545b211c9b0f725bb66b67ecb66134c7fa5e
+
 Package: com.appleboy.notification10
 Name: Notification 10
 Description: Las notificaciones con el diseño de iOS 10: tarjetas claras de vidrio, franja de arriba con el ícono, el NOMBRE DE LA APP y la hora ("ahora", "hace 5 min"), y abajo el título en negrita y el texto. Anda en la pantalla bloqueada, el centro de notificaciones y los avisos de arriba.
