@@ -256,6 +256,22 @@ SHA256: bde5f91869c7b67aaa8edb627b8920d2ed1b946d2dfdbfdd3d1c94e921c1aa99
 
 Package: com.appleboy.island16
 Name: Island 16
+Description: This update, 3.6.2: new icon, camera permission guide and a Respring button at the bottom of the settings. 3.6.1: Island Pro section with on/off switch and a slider to make the animations smaller or bigger. 3.6: new Island Pro option, a smaller and narrower island. 3.5.1: fixes the Island ID setup camera (goes to the Home Screen first and shows why if the camera is blocked). 3.5: Island ID, unlock with your face using the front camera (up to 2 faces, set up inside Island 16 with turn left, right, up and down; not as secure as Face ID). Fingerprint and face animations only show when they are used. New Notch option with size, and position controls for the island and the notch. Low battery alerts at 20, 10, 5 and 1 % turn on Low Power Mode by themselves; alerts in the island are always on. 3.2: the fingerprint shows in the island as soon as you rest your finger on the lock screen (white if it matches, shakes if not). 3.1: island always on screen, lock and Touch ID fingerprint, screen recording dot with time, music art or note icon, flashlight brightness bar and Clock timer. 3.0.1: Siri fully inside the ISLAND (no white card below), Escribir only in Claude. 3.0: Siri answers inside the ISLAND, lock icon when locked, green dot for camera and yellow dot for microphone. Includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/island16.png
+Architecture: iphoneos-arm64
+Version: 3.6.2
+Installed-Size: 424
+Filename: ./debs/com.appleboy.island16_3.6.2_iphoneos-arm64.deb
+Size: 90460
+MD5sum: e9842a32be0bcb3780a4ede93c5fcd95
+SHA256: ad23d0f56366fe690660c055f384c8fe09840d0ce567c90dd65a61ffb306d299
+
+Package: com.appleboy.island16
+Name: Island 16
 Description: This update, 3.6: new Island Pro option, a smaller and narrower island. 3.5.1: fixes the Island ID setup camera (goes to the Home Screen first and shows why if the camera is blocked). 3.5: Island ID, unlock with your face using the front camera (up to 2 faces, set up inside Island 16 with turn left, right, up and down; not as secure as Face ID). Fingerprint and face animations only show when they are used. New Notch option with size, and position controls for the island and the notch. Low battery alerts at 20, 10, 5 and 1 % turn on Low Power Mode by themselves; alerts in the island are always on. 3.2: the fingerprint shows in the island as soon as you rest your finger on the lock screen (white if it matches, shakes if not). 3.1: island always on screen, lock and Touch ID fingerprint, screen recording dot with time, music art or note icon, flashlight brightness bar and Clock timer. 3.0.1: Siri fully inside the ISLAND (no white card below), Escribir only in Claude. 3.0: Siri answers inside the ISLAND, lock icon when locked, green dot for camera and yellow dot for microphone. Includes Siri AI in ISLAND, Siri in ISLAND (beta) and Claude in ISLAND. Isla más grande (del tamaño de la Dynamic Island) con regulador de tamaño en Configuración, la hora adentro y avisos de batería baja al 25, 20, 15, 10, 5 y 1 %. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
 Maintainer: Apple Boy
 Author: Apple Boy
