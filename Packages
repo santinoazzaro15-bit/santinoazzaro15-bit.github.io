@@ -852,6 +852,20 @@ Size: 4217764
 MD5sum: 9b59e3fdd2dcefc197384ae93c6c2985
 SHA256: cb1744b5c16836031621a27ae3399e2a9838c56869d259d4bfabc3d35aaa1ad4
 
+Package: com.appleboy.sonidos28
+Name: Sonidos 28
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Description: Sonidos propios de Apple Boy para el iPhone, limpios y cortos, con el estilo de los del iPhone: teclado, bloqueo, cargador, mensajes, correo, notificaciones, cámara, pagos, FaceTime y uno propio para Siri. Tema de SnowBoard: necesita la extensión SnowBoard Sounds Extension (repo sparkdev.me). No cambia los tonos de llamada. Sonidos hechos de cero (no son de Apple).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/sonidos28.png
+Filename: ./debs/com.appleboy.sonidos28_0.2.0_iphoneos-arm64.deb
+Size: 4257566
+MD5sum: d3b966709807fe144c9e72320533111c
+SHA256: 9180d2e72e6a51d37c4e919ca67ec6aba19c42477d363b96728d27f29100a87b
+
 Package: com.appleboy.standby28
 Name: StandBy 28
 Description: Convierte el iPhone en un reloj de mesa cuando está bloqueado, cargando y apoyado de costado (en horizontal). Tres pantallas que se cambian deslizando: widgets, tus fotos y relojes (cinco estilos, mantené apretado para cambiar el color). De noche se pone rojo y baja el brillo. Se ajusta en Configuración → StandBy 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
