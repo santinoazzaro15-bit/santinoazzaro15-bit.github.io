@@ -127,6 +127,22 @@ Size: 3837672
 MD5sum: ecf348bc6945af6044e8770201a3e942
 SHA256: 40ed0fbae0bbe4131754334e22efa1bfd6df04373b082478b93825d69e6107bb
 
+Package: com.appleboy.duoisland
+Name: Duo Island
+Description: A vertical island on the side of the screen, inspired by foldable phones. Move it left or right, up or down, and make it bigger or smaller. Same features as Island Pro: Touch ID with a face animation, music, calls, timer, flashlight, screen recording, AirDrop, charging and low battery alerts, Siri in gold, black and white, Claude, ChatGPT and Gemini. New: the battery moves to a circle under the island, and the iOS Spotlight gets a strip to ask Siri and more, answered in the island. Works with Island ID 0.6.0 or later for face unlock and app lock. Only one of Island Pro and Duo Island is on at a time. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/duoisland.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 596
+Filename: ./debs/com.appleboy.duoisland_0.1.0_iphoneos-arm64.deb
+Size: 116056
+MD5sum: bca294c646b36582c72038489463626a
+SHA256: 26e1d817b37193d127b72d659499e97c5ab5375b327b2b24272cf27a80a978a5
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
