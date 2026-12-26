@@ -78,6 +78,22 @@ Size: 25368
 MD5sum: 473509b8ae2ef80734f04139e1edbdfe
 SHA256: 5e53cfa89b9a9478abfbc1113ec34ac3a85b8545e28dd2253235355ddd1fe2bf
 
+Package: com.appleboy.buttons28
+Name: Buttons 28
+Description: Cuando apretás un botón del iPhone o del iPad, el borde de la pantalla se hunde con un bulto negro animado justo al lado: volumen, botón lateral, silencio y también el botón de inicio. En Configuración → Buttons 28 lo prendés o apagás, lo corrés para un lado o para el otro, elegís el tamaño y podés activar "Liquid buttons" para que el bulto sea de vidrio líquido. 0.2.0: detecta el dispositivo (iPhone o iPad) y pone cada bulto donde está el botón; en el iPad, el de encendido sale de arriba. Diseño propio de Apple Boy (no es de Apple). Para iOS 15 y 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/buttons28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 224
+Filename: ./debs/com.appleboy.buttons28_0.2.0_iphoneos-arm64.deb
+Size: 28878
+MD5sum: a61e047b46da4ba7e2a8503d9cf9c79c
+SHA256: d82c77f3526ff313541f0205407bf891518fe1f4c1cbf4274d481e773c85f50c
+
 Package: com.appleboy.center28
 Name: Center 28
 Description: Centro de control de vidrio dibujado por Apple Boy: botones redondos, música, brillo y volumen en barras, Enfoque, y páginas de música y conexiones (deslizá hacia arriba o tocá los íconos de la derecha). Mantené apretado o tocá + para editar: quitá con −, arrastrá para mover y agregá con "Agregar un control". Se apaga en Configuración → Center 28. No lo instales junto con Center 10 ni Center 11.
