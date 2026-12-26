@@ -223,6 +223,22 @@ Size: 129356
 MD5sum: 1e786eadc3e3f83d1ffef3fb4c951985
 SHA256: c79d1755f64bf29b8b2388370292525a72c6d60eb032cbc6f2e3a3c2fb418513
 
+Package: com.appleboy.duoisland
+Name: Duo Island
+Description: New in 0.4.1: letters always read straight, in a narrow column that grows down, and the iOS silent mode banner is gone. 0.4.0: much smaller animations. Green dot while the camera is in use and yellow dot while the microphone is in use, always visible in the island, replacing the iOS one. 0.3.0: a new Spotlight in gold, black and white glass, with Siri, your AI and tools on the other side and lots of squares with things to ask; the Siri circle spins in the island while Spotlight is open; the island is slightly bigger. 0.2.0: when idle the island is a small black circle; everything opens downwards; the Siri circle only shows when you use Siri. A vertical island on the side of the screen, inspired by foldable phones. Move it left or right, up or down, and make it bigger or smaller. Same features as Island Pro: Touch ID with a face animation, music, calls, timer, flashlight, screen recording, AirDrop, charging and low battery alerts, Siri in gold, black and white, Claude, ChatGPT and Gemini. New: the battery moves to a circle under the island, and the iOS Spotlight lets you ask Siri and more, answered in the island. Works with Island ID 0.6.0 or later for face unlock and app lock. Only one of Island Pro and Duo Island is on at a time. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/duoisland.png
+Architecture: iphoneos-arm64
+Version: 0.4.1
+Installed-Size: 652
+Filename: ./debs/com.appleboy.duoisland_0.4.1_iphoneos-arm64.deb
+Size: 130914
+MD5sum: 517f9c23bd29f0f300195720b8c9db47
+SHA256: 946d56fca8aaa60f5054dbd7f6053e9cad88f23ad555a002c1dd8018fbc04116
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
