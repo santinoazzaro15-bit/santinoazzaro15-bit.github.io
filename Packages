@@ -1106,6 +1106,22 @@ Size: 74148
 MD5sum: 8df482ec1374721a21a30cb2348595c5
 SHA256: 544efc6854b7b447f9af90a7788bd3dca48b8dec3059d89989770b7819dbc87a
 
+Package: com.appleboy.islandid
+Name: Island ID
+Description: New in 0.7.0: smaller animations that match Duo Island, upright with the iPhone on its side. New in 0.6.0: works with Duo Island, following its place and size. New in 0.5.0: a locked app does not open until it sees your face, so only the animation shows (no more black screen). New in 0.4.0: glowing rings that spin while it recognizes you, and with the Notch of Island Pro a white face floats below the notch. New in 0.3.0: on the lock screen the island is always there with a padlock, and it stretches with a green face and a light blue ring while it looks for you. New in 0.2.2: the face animation is a rounded square instead of a circle. New icon in 0.2.1: white, with four green squares and the face. Unlock with your face using the front camera, with a green face on a black island (own drawing). Works alone or with Island Pro or Duo Island and has its own section in Settings. Can also lock the apps you choose (App Store and others) until it sees your face. Up to 2 faces, with an optional mask mode. New in 0.2.0: white setup screen that opens from the island, light blue guide that follows your face, and marks that show where to turn. Experimental: not as secure as Face ID, a photo can fool it. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/islandid.png?v=2
+Architecture: iphoneos-arm64
+Version: 0.7.0
+Installed-Size: 424
+Filename: ./debs/com.appleboy.islandid_0.7.0_iphoneos-arm64.deb
+Size: 74924
+MD5sum: 8b4c3f744a197c5f6bf58b54a748c1dc
+SHA256: 100d2070a201a110be9a05d31c449731f1a951fe646e51d26593f3accdf86863
+
 Package: com.appleboy.siri28
 Name: Siri 28
 Description: Una app para hablar en vivo, con el círculo y las luces de colores abajo de la pantalla. Cinco opciones: Siri normal, Siri AI (la Siri de siempre con las luces nuevas abajo), Claude, Gemini y ChatGPT. También se puede escribir. Para Claude, Gemini y ChatGPT hace falta poner tu propia API key adentro de la app. Diseño propio de Apple Boy (no es de Apple, Anthropic, Google ni OpenAI). Para iOS 16.
