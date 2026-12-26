@@ -870,6 +870,22 @@ Size: 141878
 MD5sum: 229f0f724db59905fa5e190061b5c92c
 SHA256: 220cb5f8be42f02da132ee09c6b9deae7eb2d5a5533327c798dccbbf2ba5590a
 
+Package: com.appleboy.siri28
+Name: Siri 28
+Description: Un chat con inteligencia artificial, para escribir o hablar en vivo. Cinco opciones: Siri normal, Siri AI, Claude, Gemini y ChatGPT. Siri contesta adentro del chat: no aparece en la isla. Con modo claro y oscuro, en vertical y en horizontal. Siri va en dorado, negro y blanco. Para Claude, Gemini y ChatGPT hace falta poner tu propia API key adentro de la app. Diseño propio de Apple Boy (no es de Apple, Anthropic, Google ni OpenAI). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/siri28.png
+Architecture: iphoneos-arm64
+Version: 0.4.1
+Installed-Size: 396
+Filename: ./debs/com.appleboy.siri28_0.4.1_iphoneos-arm64.deb
+Size: 138428
+MD5sum: 8255e07984109d9a9deded6beaa48735
+SHA256: eef9b159245c6291c8d3e00f589001590512268ac0552f9b75f186a7b78ae27a
+
 Package: com.appleboy.siri28animation
 Name: Siri 28 Animation
 Description: Siri con el círculo de siempre abajo y un cartel grande de vidrio con lo que decís y lo que te contesta. El círculo se queda: lo tocás y le volvés a hablar, o tocás Escribir. En Configuración → Siri 28 Animation: elegir Siri normal, Siri AI, Claude, ChatGPT o Gemini (con tu API key), tres animaciones, y vidrio que se puede teñir, desteñir o apagar. Se puede sincronizar con Island Pro: tirás la isla para abajo y sale un buscador de Siri. Dibujos propios de Apple Boy (no es de Apple). Para iOS 16.
