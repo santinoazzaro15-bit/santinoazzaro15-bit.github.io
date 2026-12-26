@@ -331,6 +331,20 @@ Size: 476588
 MD5sum: b774f3062910e4b7a45b0430dad7d5a3
 SHA256: cd192ab4fd303dc8f2cfb3fb5f9701f28583fd40566c3adc0e37b07400267bca
 
+Package: com.appleboy.icons28
+Name: Icons 28
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy con terminación de vidrio estilo iOS 27 (tema de SnowBoard). Trae además dos temas para el ícono de Siri: "Siri 28" y "Siri AI" (activá uno solo).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/icons28.png
+Filename: ./debs/com.appleboy.icons28_0.2.0_iphoneos-arm64.deb
+Size: 478396
+MD5sum: a09e68ce627a429f2981c8df5de3a306
+SHA256: 1bf99c44b2e32063b7f2f63cf8893f0d67e47d9e90968dce8bd7fb0360eeb8d6
+
 Package: com.appleboy.iconssettings28
 Name: Icons Settings 28
 Version: 0.1.0
@@ -358,6 +372,20 @@ Filename: ./debs/com.appleboy.iconssettings28_0.2.0_iphoneos-arm64.deb
 Size: 265496
 MD5sum: 54dee377b5b3f121b5eb6d0358e348be
 SHA256: 81f4c27c3fe5254e687941f6a8858ef8797fd5cba54b3bebb9da43ef1fc8e10d
+
+Package: com.appleboy.iconssettings28
+Name: Icons Settings 28
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy para la lista de Configuración (Wi-Fi, Bluetooth, Face ID, Siri, General y más) con vidrio estilo iOS 27. Tema de SnowBoard: necesita la extensión Settings Icons activada.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/iconssettings28.png
+Filename: ./debs/com.appleboy.iconssettings28_0.3.0_iphoneos-arm64.deb
+Size: 259568
+MD5sum: 0e74dfd513dc7b4a4dfb540ee3b8937c
+SHA256: b991b2101312f78d8eed527c2b032b40a8b823eab186e9b51ca59598634e0a3e
 
 Package: com.appleboy.interfaz28
 Name: Interfaz 28
