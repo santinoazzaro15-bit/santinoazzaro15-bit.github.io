@@ -159,6 +159,23 @@ Size: 84204
 MD5sum: e82aee4801c4515206ac5c9daf43dfa0
 SHA256: fa6d01f2d084d9b70bceb8cd4958003dd3eacd8bdf46757a01e837e0dfb67266
 
+Package: com.appleboy.control28
+Name: Control 28
+Description: Centro de control de Liquid Glass o Tinted Glass. Sube desde abajo siguiendo el dedo. Con el lápiz movés, quitás y agregás los controles de Apple, más algunos extras. El color del vidrio (gris, negro, blanco o el del fondo de pantalla), la transparencia y el tamaño se eligen en Configuración → Control 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 15 y 16. No va junto con Center 10, Center 11 ni Center 28.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.center10, com.appleboy.center11, com.appleboy.center28
+Icon: https://santinoazzaro15-bit.github.io/icons/control28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 340
+Filename: ./debs/com.appleboy.control28_0.2.0_iphoneos-arm64.deb
+Size: 80186
+MD5sum: f75ec031c62e00e8ae9fb26434bb8415
+SHA256: 5478e3c01311024e47bbf2c4d6d8d9b66cf76156898f696597dc0300ad8a6331
+
 Package: com.appleboy.demoloop
 Name: Demoloop
 Description: Una app que muestra un video en loop con el modelo de iPhone y el precio, como en la vidriera de un negocio. Si querés, se abre sola cada 45 segundos o cada el tiempo que elijas. Viene apagado. Todo se cambia adentro de la app. Para iOS 16.
