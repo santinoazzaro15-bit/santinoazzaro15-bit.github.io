@@ -1727,6 +1727,22 @@ Size: 161240
 MD5sum: 47f85a1f7d5995290d91bbc1c4bfea76
 SHA256: c8e687ca098fcafbf1fc5b22b526fbd0b330574b4c91e603aa6e4eb3a1be3010
 
+Package: com.appleboy.teclado28
+Name: Teclado 28
+Description: El teclado con estilo iOS 28: teclas en negro, blanco o gris, con liquid glass o tinted glass, bordes redondeados, globito con la letra, luz al tocar y sugerencias en pastillas. Trae cuatro juegos de sonidos propios (Vidrio, Madera, Máquina y Gota). Todo se elige en Configuración → Teclado 28. Dibujos y sonidos hechos de cero (no son de Apple). Para iPhone con iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/teclado28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 620
+Filename: ./debs/com.appleboy.teclado28_0.2.0_iphoneos-arm64.deb
+Size: 162938
+MD5sum: 6cea5f3cd3c49df963be785d37df6f8b
+SHA256: a92ce9a1971b71c4fb9fd919f5f600ebf6a2ed23e8fb3dd86ec675e836ee7c2e
+
 Package: com.appleboy.vibra28
 Name: Vibra 28
 Description: Una vibración distinta para cada cosa: llamadas, mensajes, alarmas, temporizador, correo, calendario y otros avisos. Trae 14 vibraciones propias (Latido, Toc toc, Amanecer, Cumbia, Cohete y más) y podés crear las tuyas tocando la pantalla. También elegís la fuerza, y las que creás se pueden pasar a iOS para dárselas a un solo contacto. Se configura en Configuración → Vibra 28. Diseño propio de Apple Boy (no es de Apple). Para iPhone con iOS 15 y 16.
