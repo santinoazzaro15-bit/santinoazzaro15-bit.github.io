@@ -94,6 +94,23 @@ Size: 46334
 MD5sum: d4b64fca743beaf0787605a4a4ffc10f
 SHA256: 05d84e3194131a103f2e3b827aa7cb1fcd6e1fba397ce29f45fdef08beaebd83
 
+Package: com.appleboy.control28
+Name: Control 28
+Description: Centro de control de vidrio en dorado, negro y blanco. Conexiones, música con tapa, brillo, volumen, No molestar, linterna, captura de pantalla, modo oscuro y más, con accesos para prender y apagar tus tweaks de Apple Boy. Tocá el lápiz para mover, quitar o agregar controles. Tres estilos, transparencia y tamaño en Configuración → Control 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 15 y 16. No va junto con Center 10, Center 11 ni Center 28.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.center10, com.appleboy.center11, com.appleboy.center28
+Icon: https://santinoazzaro15-bit.github.io/icons/control28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 356
+Filename: ./debs/com.appleboy.control28_0.1.0_iphoneos-arm64.deb
+Size: 84204
+MD5sum: e82aee4801c4515206ac5c9daf43dfa0
+SHA256: fa6d01f2d084d9b70bceb8cd4958003dd3eacd8bdf46757a01e837e0dfb67266
+
 Package: com.appleboy.demoloop
 Name: Demoloop
 Description: Una app que muestra un video en loop con el modelo de iPhone y el precio, como en la vidriera de un negocio. Si querés, se abre sola cada 45 segundos o cada el tiempo que elijas. Viene apagado. Todo se cambia adentro de la app. Para iOS 16.
