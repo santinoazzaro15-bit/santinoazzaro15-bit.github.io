@@ -1325,3 +1325,19 @@ Size: 115286
 MD5sum: 7723af24ebf52dd4bf5aca33202c81fb
 SHA256: e2a24961e29e8902a46e132b60c1bec5ea699657fe6a4fa8766aa803e61b12a7
 
+Package: com.appleboy.vibra28
+Name: Vibra 28
+Description: Una vibración distinta para cada cosa: llamadas, mensajes, alarmas, temporizador, correo, calendario y otros avisos. Trae 14 vibraciones propias (Latido, Toc toc, Amanecer, Cumbia, Cohete y más) y podés crear las tuyas tocando la pantalla. También elegís la fuerza, y las que creás se pueden pasar a iOS para dárselas a un solo contacto. Se configura en Configuración → Vibra 28. Diseño propio de Apple Boy (no es de Apple). Para iPhone con iOS 15 y 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/vibra28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 300
+Filename: ./debs/com.appleboy.vibra28_0.1.0_iphoneos-arm64.deb
+Size: 62202
+MD5sum: eda8582d529845b17c1571f97685e73a
+SHA256: f412236a467e3083a40e13b365cc80a64a579ceeb8605e966c17a5626bc98bc5
+
