@@ -14,6 +14,22 @@ Size: 687138
 MD5sum: 0d0c00da042f1d3dc7c923cc9c96ea15
 SHA256: 232df56cb1a075d0a6638d953c480c711646d9ade1f537f5d3aaf84c6c179d01
 
+Package: com.appleboy.bateria28
+Name: Batería 28
+Description: La batería en la isla, con el porcentaje y el tiempo que queda. Al tocarla se abre una tarjeta de vidrio en dorado, negro y blanco: cuánto dura y hasta qué hora, el dibujo de las últimas 12 horas, salud, ciclos, temperatura y consumo (si el iPhone deja leerlos), y un botón para el Ahorro de batería. Avisos propios al enchufar, con batería baja y con la carga completa. Usa la isla de Island Pro o de Duo Island; si no hay ninguna, pone una propia. Se ajusta en Configuración → Batería 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/bateria28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 292
+Filename: ./debs/com.appleboy.bateria28_0.1.0_iphoneos-arm64.deb
+Size: 53292
+MD5sum: 228ae973506c065be7cc52f4bc9e689b
+SHA256: 7d8d7f86725e26a1274c4326ff853a7d85e4b59e32c52661e79c2601ee2231e8
+
 Package: com.appleboy.buttons28
 Name: Buttons 28
 Description: Cuando apretás un botón del iPhone, el borde de la pantalla se hunde con un bulto negro animado justo al lado: volumen, botón lateral, silencio y también el botón de inicio. En Configuración → Buttons 28 lo prendés o apagás, lo corrés para un lado o para el otro, elegís el tamaño y podés activar "Liquid buttons" para que el bulto sea de vidrio líquido. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
