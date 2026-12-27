@@ -271,6 +271,22 @@ Size: 131550
 MD5sum: cd7f4e1f209e730ef980e5937e4b6bc3
 SHA256: 53acf9bcf49876f9f9c509fdde696a75c5172f8debd7b49a25c45d02fc4e6204
 
+Package: com.appleboy.duoisland
+Name: Duo Island
+Description: A vertical island on the side of the screen, inspired by foldable phones, with the battery in a circle under it. New in 0.5.0: Liquid glass section (liquid or tinted, color and transparency), neutral black, white and gray look with a color you can choose, and the Spotlight is no longer part of this tweak (it moves to Siri 28 Animation). Move it left or right, up or down, and make it bigger or smaller. Touch ID with a face animation, music, calls, timer, flashlight, screen recording, AirDrop, charging and low battery alerts, camera and microphone dots, Siri, Claude, ChatGPT and Gemini. Works with Island ID for face unlock and app lock. Only one of Island Pro and Duo Island is on at a time. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/duoisland.png
+Architecture: iphoneos-arm64
+Version: 0.5.0
+Installed-Size: 540
+Filename: ./debs/com.appleboy.duoisland_0.5.0_iphoneos-arm64.deb
+Size: 116546
+MD5sum: dfc4fe91b46711e52b2c381ef5bc5b43
+SHA256: ec5e6ce7055158fe57c421de12b0604d1f0163b88d76c3cd8a0dc3dda81a27da
+
 Package: com.appleboy.fondosvivos28
 Name: Fondos vivos 28
 Description: Fondos de pantalla que se mueven, en la pantalla de bloqueo y en la de inicio. Trae ocho dibujos propios (Pliegues, Gotas, Laguna, Aurora, Órbita, Perla, Mareas y Nube), cada uno en claro y en oscuro. Se aceleran un instante al desbloquear y acompañan cuando inclinás el iPhone. En Configuración → Fondos vivos 28: elegir un fondo para cada pantalla viéndolos en movimiento, velocidad, color, oscurecer y ahorro de batería. No cambia tu fondo de iOS: al apagarlo vuelve el que tenías. Arte propio de Apple Boy (no es de Apple). Para iOS 16.
