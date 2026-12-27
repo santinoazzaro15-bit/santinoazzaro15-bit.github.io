@@ -78,6 +78,22 @@ Size: 31942
 MD5sum: e95d70b9cb0071d14abf262b99c6ff85
 SHA256: 15d78a2ae3a670381f5d8f743aebd23c914d7a0fc96c56116f5e4071c089ac01
 
+Package: com.appleboy.camara28
+Name: Cámara 28
+Description: La app Cámara con botones de vidrio y luz dorada, negra y blanca: aro dorado que gira en el obturador (más rápido cuando grabás), cápsula de vidrio en el modo elegido, panel de vidrio abajo, dibujos propios, última foto redonda, enfoque con esquinas doradas y una luz que recorre el borde al sacar una foto. Cada parte se prende y apaga en Configuración → Cámara 28. No cambia la calidad de las fotos ni la app Fotos. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/camara28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 256
+Filename: ./debs/com.appleboy.camara28_0.1.0_iphoneos-arm64.deb
+Size: 46334
+MD5sum: d4b64fca743beaf0787605a4a4ffc10f
+SHA256: 05d84e3194131a103f2e3b827aa7cb1fcd6e1fba397ce29f45fdef08beaebd83
+
 Package: com.appleboy.demoloop
 Name: Demoloop
 Description: Una app que muestra un video en loop con el modelo de iPhone y el precio, como en la vidriera de un negocio. Si querés, se abre sola cada 45 segundos o cada el tiempo que elijas. Viene apagado. Todo se cambia adentro de la app. Para iOS 16.
