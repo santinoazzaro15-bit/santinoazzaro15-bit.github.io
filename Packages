@@ -206,6 +206,23 @@ Size: 130914
 MD5sum: 517f9c23bd29f0f300195720b8c9db47
 SHA256: 946d56fca8aaa60f5054dbd7f6053e9cad88f23ad555a002c1dd8018fbc04116
 
+Package: com.appleboy.fondosvivos28
+Name: Fondos vivos 28
+Description: Fondos de pantalla que se mueven, en la pantalla de bloqueo y en la de inicio. Trae ocho dibujos propios (Pliegues, Gotas, Laguna, Aurora, Órbita, Perla, Mareas y Nube), cada uno en claro y en oscuro. Se aceleran un instante al desbloquear y acompañan cuando inclinás el iPhone. En Configuración → Fondos vivos 28: elegir un fondo para cada pantalla viéndolos en movimiento, velocidad, color, oscurecer y ahorro de batería. No cambia tu fondo de iOS: al apagarlo vuelve el que tenías. Arte propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.tendiespro
+Icon: https://santinoazzaro15-bit.github.io/icons/fondosvivos28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 380
+Filename: ./debs/com.appleboy.fondosvivos28_0.1.0_iphoneos-arm64.deb
+Size: 64172
+MD5sum: ef16829cab06ab488825d038fc469cc6
+SHA256: eacdf91237fdaafd9ae24fe5e5e7cd155870f8d3354d7f3c4e85c79123bd8195
+
 Package: com.appleboy.glass28
 Name: Glass 28
 Description: Efecto de vidrio esmerilado en todo el sistema: Dock, carpetas, Centro de control, notificaciones, barras de las apps y alertas, con desenfoque, brillo y bordes de luz dibujados por Apple Boy. Se prende y apaga en Configuración → Glass 28.
