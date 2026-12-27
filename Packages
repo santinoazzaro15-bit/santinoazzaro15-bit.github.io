@@ -441,6 +441,20 @@ Size: 478396
 MD5sum: a09e68ce627a429f2981c8df5de3a306
 SHA256: 1bf99c44b2e32063b7f2f63cf8893f0d67e47d9e90968dce8bd7fb0360eeb8d6
 
+Package: com.appleboy.icons28
+Name: Icons 28
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy con terminación de vidrio estilo iOS 27 (tema de SnowBoard). Incluye el ícono de la app Juegos 28. Trae además dos temas para el ícono de Siri: "Siri 28" y "Siri AI" (activá uno solo).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/icons28.png
+Filename: ./debs/com.appleboy.icons28_0.3.0_iphoneos-arm64.deb
+Size: 502444
+MD5sum: 3e7a9302148638743c07596397ed0750
+SHA256: f8b762bc75d1903249fb66d1efd77ab91b168cf8ebfcfb12d5c282548f14d444
+
 Package: com.appleboy.iconssettings28
 Name: Icons Settings 28
 Version: 0.1.0
@@ -482,6 +496,20 @@ Filename: ./debs/com.appleboy.iconssettings28_0.3.0_iphoneos-arm64.deb
 Size: 259568
 MD5sum: 0e74dfd513dc7b4a4dfb540ee3b8937c
 SHA256: b991b2101312f78d8eed527c2b032b40a8b823eab186e9b51ca59598634e0a3e
+
+Package: com.appleboy.iconssettings28
+Name: Icons Settings 28
+Version: 0.4.0
+Architecture: iphoneos-arm64
+Description: Íconos propios de Apple Boy para la lista de Configuración (Wi-Fi, Bluetooth, Face ID, Siri, General y más) con vidrio estilo iOS 27. Tema de SnowBoard: necesita la extensión Settings Icons activada.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Themes
+Icon: https://santinoazzaro15-bit.github.io/icons/iconssettings28.png
+Filename: ./debs/com.appleboy.iconssettings28_0.4.0_iphoneos-arm64.deb
+Size: 266192
+MD5sum: e386feab45d95911beb9fc4f8e8b2fc2
+SHA256: d3285c128c26a08588ea56270a0d4e7947f1e576913485b121f0ecc87450fe32
 
 Package: com.appleboy.interfaz28
 Name: Interfaz 28
@@ -1121,6 +1149,22 @@ Filename: ./debs/com.appleboy.islandid_0.7.0_iphoneos-arm64.deb
 Size: 74924
 MD5sum: 8b4c3f744a197c5f6bf58b54a748c1dc
 SHA256: 100d2070a201a110be9a05d31c449731f1a951fe646e51d26593f3accdf86863
+
+Package: com.appleboy.juegos28
+Name: Juegos 28
+Description: Todos tus juegos en una sola app. Encuentra solos los juegos que tenés instalados y los muestra en Inicio, Actividad, Biblioteca y Buscar. Seguí jugando desde donde quedaste, marcá favoritos, ordená por categoría, mirá cuánto jugás por día y a cada juego, sumá rachas y logros, y buscá juegos nuevos en App Store. El tiempo se cuenta desde el primer respring y queda solo en tu iPhone. Diseño e ícono propios de Apple Boy (no es de Apple ni usa Game Center). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/juegos28.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 464
+Filename: ./debs/com.appleboy.juegos28_0.1.0_iphoneos-arm64.deb
+Size: 138452
+MD5sum: f08166fa2cd5bd6a0e2e39ee0004a613
+SHA256: 63e9717aa56664e91ffb250e55d8a69b1ab3986054ea24cd0db32fe5ddb0d5d9
 
 Package: com.appleboy.siri28
 Name: Siri 28
