@@ -1282,6 +1282,22 @@ Size: 75440
 MD5sum: e2ae00627a0d4fd8c92436127a20b133
 SHA256: 242fefa05cd8909c82a779feb37f2974485e604cef9ef023dfc2857eb3e31f51
 
+Package: com.appleboy.islandid
+Name: Island ID
+Description: New in 0.8.0: Liquid glass section, to make the island liquid or tinted glass. New in 0.7.1: safer start, and it turns itself off if SpringBoard keeps restarting. New in 0.7.0: smaller animations that match Duo Island, upright with the iPhone on its side. New in 0.6.0: works with Duo Island, following its place and size. New in 0.5.0: a locked app does not open until it sees your face, so only the animation shows (no more black screen). New in 0.4.0: glowing rings that spin while it recognizes you, and with the Notch of Island Pro a white face floats below the notch. New in 0.3.0: on the lock screen the island is always there with a padlock, and it stretches with a green face and a light blue ring while it looks for you. New in 0.2.2: the face animation is a rounded square instead of a circle. New icon in 0.2.1: white, with four green squares and the face. Unlock with your face using the front camera, with a green face on a black island (own drawing). Works alone or with Island Pro or Duo Island and has its own section in Settings. Can also lock the apps you choose (App Store and others) until it sees your face. Up to 2 faces, with an optional mask mode. New in 0.2.0: white setup screen that opens from the island, light blue guide that follows your face, and marks that show where to turn. Experimental: not as secure as Face ID, a photo can fool it. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/islandid.png?v=2
+Architecture: iphoneos-arm64
+Version: 0.8.0
+Installed-Size: 428
+Filename: ./debs/com.appleboy.islandid_0.8.0_iphoneos-arm64.deb
+Size: 77658
+MD5sum: f61883a1613e19f56ec7e1887e8dda07
+SHA256: 06390072c85917fac7d076efc8658e0cd59dccab15830eff9e412b5c8987b72e
+
 Package: com.appleboy.juegos28
 Name: Juegos 28
 Description: Todos tus juegos en una sola app. Encuentra solos los juegos que tenés instalados y los muestra en Inicio, Actividad, Biblioteca y Buscar. Seguí jugando desde donde quedaste, marcá favoritos, ordená por categoría, mirá cuánto jugás por día y a cada juego, sumá rachas y logros, y buscá juegos nuevos en App Store. El tiempo se cuenta desde el primer respring y queda solo en tu iPhone. Diseño e ícono propios de Apple Boy (no es de Apple ni usa Game Center). Para iOS 16.
