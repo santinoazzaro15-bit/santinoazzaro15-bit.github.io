@@ -94,6 +94,22 @@ Size: 31942
 MD5sum: e95d70b9cb0071d14abf262b99c6ff85
 SHA256: 15d78a2ae3a670381f5d8f743aebd23c914d7a0fc96c56116f5e4071c089ac01
 
+Package: com.appleboy.buttons28
+Name: Buttons 28
+Description: Cuando apretás un botón del iPhone o del iPad, el borde de la pantalla se hunde con un bulto negro animado justo al lado: volumen, botón lateral, silencio y también el botón de inicio. En Configuración → Buttons 28 lo prendés o apagás, lo corrés para un lado o para el otro, elegís el tamaño y podés activar "Liquid glass" para que el bulto sea de vidrio, transparente o con color. 0.4.0: apartado Liquid glass con Liquid o Tinted glass en negro, gris, blanco o el color del fondo. 0.3.0: el modo silencio tiene animación propia con campanita y esconde el cartel de iOS. 0.2.0: detecta el dispositivo (iPhone o iPad) y pone cada bulto donde está el botón; en el iPad, el de encendido sale de arriba. Diseño propio de Apple Boy (no es de Apple). Para iOS 15 y 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/buttons28.png
+Architecture: iphoneos-arm64
+Version: 0.4.0
+Installed-Size: 232
+Filename: ./debs/com.appleboy.buttons28_0.4.0_iphoneos-arm64.deb
+Size: 32754
+MD5sum: e75d5250c895e226d88db5fe27c3bde9
+SHA256: 40c393437ef69195adb737d79470f9f0c653db592b0fc75f42e8df603cc70bf5
+
 Package: com.appleboy.camara28
 Name: Cámara 28
 Description: La app Cámara con botones de vidrio y luz dorada, negra y blanca: aro dorado que gira en el obturador (más rápido cuando grabás), cápsula de vidrio en el modo elegido, panel de vidrio abajo, dibujos propios, última foto redonda, enfoque con esquinas doradas y una luz que recorre el borde al sacar una foto. Cada parte se prende y apaga en Configuración → Cámara 28. No cambia la calidad de las fotos ni la app Fotos. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
