@@ -1743,6 +1743,22 @@ Size: 115286
 MD5sum: 7723af24ebf52dd4bf5aca33202c81fb
 SHA256: e2a24961e29e8902a46e132b60c1bec5ea699657fe6a4fa8766aa803e61b12a7
 
+Package: com.appleboy.standby28
+Name: StandBy 28
+Description: Convierte el iPhone en un reloj de mesa cuando está bloqueado, cargando y apoyado de costado (en horizontal). Tres pantallas que se cambian deslizando: widgets, tus fotos y relojes (cinco estilos, mantené apretado para cambiar el color). De noche se pone rojo y baja el brillo. Se ajusta en Configuración → StandBy 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/standby28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 524
+Filename: ./debs/com.appleboy.standby28_0.2.0_iphoneos-arm64.deb
+Size: 119800
+MD5sum: 84366179027a650561e4f663a2b9a9db
+SHA256: 149d65e456f9001be00606d98e687088ec1ab16ea796dbf9db771b2eed2e938a
+
 Package: com.appleboy.teclado28
 Name: Teclado 28
 Description: El teclado con estilo iOS 28: teclas de vidrio en dorado, negro y blanco, bordes redondeados, globito con la letra, luz al tocar y sugerencias en pastillas. Trae cuatro juegos de sonidos propios (Vidrio, Madera, Máquina y Gota). Todo se elige en Configuración → Teclado 28. Dibujos y sonidos hechos de cero (no son de Apple). Para iPhone con iOS 16.
