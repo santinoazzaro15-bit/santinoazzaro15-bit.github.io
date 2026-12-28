@@ -142,6 +142,22 @@ Size: 46334
 MD5sum: d4b64fca743beaf0787605a4a4ffc10f
 SHA256: 05d84e3194131a103f2e3b827aa7cb1fcd6e1fba397ce29f45fdef08beaebd83
 
+Package: com.appleboy.camara28
+Name: Cámara 28
+Description: La app Cámara con botones de vidrio en blanco, gris y negro: aro plateado que gira en el obturador (más rápido cuando grabás), cápsula en el modo elegido, panel de vidrio abajo, dibujos propios, última foto redonda, enfoque nuevo y una luz que recorre el borde al sacar una foto. En Configuración → Cámara 28 está el apartado Liquid glass (Liquid o Tinted, color y transparencia) y cada parte se prende y apaga. 0.2.0: casi sin dorado y apartado Liquid glass. No cambia la calidad de las fotos ni la app Fotos. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/camara28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 256
+Filename: ./debs/com.appleboy.camara28_0.2.0_iphoneos-arm64.deb
+Size: 45198
+MD5sum: 6ef1ce418058f1d3653b3e758a6baa43
+SHA256: f745576c6f3dcc59132f6501e1be7a439e0fd979386bed3e3189950b4e7f6868
+
 Package: com.appleboy.control28
 Name: Control 28
 Description: Centro de control de vidrio en dorado, negro y blanco. Conexiones, música con tapa, brillo, volumen, No molestar, linterna, captura de pantalla, modo oscuro y más, con accesos para prender y apagar tus tweaks de Apple Boy. Tocá el lápiz para mover, quitar o agregar controles. Tres estilos, transparencia y tamaño en Configuración → Control 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 15 y 16. No va junto con Center 10, Center 11 ni Center 28.
