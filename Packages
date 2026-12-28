@@ -1459,6 +1459,22 @@ Size: 138832
 MD5sum: d22c46fe2927e7e01928ab7d81957910
 SHA256: 6d8cc4d1729192e00e81cef50e77f98ee0c4bea4652312b673d1457918cb0cb0
 
+Package: com.appleboy.logobateria28
+Name: Logo batería 28
+Description: 0.2.0: sin dorado, salvo un toque clarito en la punta si lo elegís, y apartado Liquid Glass. Cambia el logo de la batería de arriba por uno macizo, sin contorno, con el número adentro, al estilo de iOS 27. Se vacía con la carga, muestra un rayito al cargar y se pone verde, amarillo o rojo como siempre. En blanco y negro o con un toque dorado, y con vidrio si querés. Se ajusta en Configuración → Logo batería 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/logobateria28.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 216
+Filename: ./debs/com.appleboy.logobateria28_0.2.0_iphoneos-arm64.deb
+Size: 30186
+MD5sum: 217710d918910bb4c39bd323b605813d
+SHA256: a0244b21877b99cb9aaaedf967bc5a3fafc25b6cf9dfafc81ab391aad941fe17
+
 Package: com.appleboy.siri28
 Name: Siri 28
 Description: Una app para hablar en vivo, con el círculo y las luces de colores abajo de la pantalla. Cinco opciones: Siri normal, Siri AI (la Siri de siempre con las luces nuevas abajo), Claude, Gemini y ChatGPT. También se puede escribir. Para Claude, Gemini y ChatGPT hace falta poner tu propia API key adentro de la app. Diseño propio de Apple Boy (no es de Apple, Anthropic, Google ni OpenAI). Para iOS 16.
