@@ -516,6 +516,22 @@ Size: 48568
 MD5sum: d731979b639180996346e0a48d7634e2
 SHA256: 9f59609b7981680344b7235ef2f48d57a045f6f10edbd0d8caaae153a991084f
 
+Package: com.appleboy.glassdefinitor
+Name: Glass Definitor
+Description: Todo el sistema de vidrio y del color que elijas: apps, Ajustes, Siri, Centro de control, notificaciones, Dock, carpetas, teclado, carteles, barras e íconos. Viene en gris, con paleta de colores, transparencia, tinte y un apartado Liquid glass (liquid o tinted). Al tocar un color hace Respring. Se maneja en Configuración → Glass Definitor.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/glassdefinitor.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 272
+Filename: ./debs/com.appleboy.glassdefinitor_0.2.0_iphoneos-arm64.deb
+Size: 50704
+MD5sum: 7b97de20b7a0634ee140ced60eed3d0b
+SHA256: 12113985f9d5edc0026c1b9c0df1e2638ecfc8e89fe12cd02f762ed71e9b397f
+
 Package: com.appleboy.home28
 Name: 28 Home
 Description: Editor de íconos para la pantalla de inicio. Pasa cualquier paquete de íconos (Icons 28, otros temas de SnowBoard o los de siempre) a original, oscuro, transparente o del color que elijas, y hace las apps más grandes o más chiquitas, con o sin nombres. Mantené apretada la pantalla de inicio y tocá el pincel de arriba, o entrá a Configuración → 28 Home. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
