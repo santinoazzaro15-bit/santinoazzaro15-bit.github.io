@@ -4,31 +4,31 @@
   "itemCornerRadius": 10,
   "banners": [
     {
-      "url": "https://santinoazzaro15-bit.github.io/banners/islandpro.jpg",
+      "url": "https://santinoazzaro15-bit.github.io/banners/islandpro-2.jpg",
       "title": "Island Pro",
       "package": "com.appleboy.island16",
       "hideShadow": false
     },
     {
-      "url": "https://santinoazzaro15-bit.github.io/banners/duoisland.jpg",
+      "url": "https://santinoazzaro15-bit.github.io/banners/duoisland-2.jpg",
       "title": "Duo Island",
       "package": "com.appleboy.duoisland",
       "hideShadow": false
     },
     {
-      "url": "https://santinoazzaro15-bit.github.io/banners/islandid.jpg",
+      "url": "https://santinoazzaro15-bit.github.io/banners/islandid-2.jpg",
       "title": "Island ID",
       "package": "com.appleboy.islandid",
       "hideShadow": false
     },
     {
-      "url": "https://santinoazzaro15-bit.github.io/banners/home28.jpg",
+      "url": "https://santinoazzaro15-bit.github.io/banners/home28-2.jpg",
       "title": "28 Home",
       "package": "com.appleboy.home28",
       "hideShadow": false
     },
     {
-      "url": "https://santinoazzaro15-bit.github.io/banners/siri28.jpg",
+      "url": "https://santinoazzaro15-bit.github.io/banners/siri28-2.jpg",
       "title": "Siri 28",
       "package": "com.appleboy.siri28",
       "hideShadow": false
