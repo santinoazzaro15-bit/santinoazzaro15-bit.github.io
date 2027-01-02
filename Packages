@@ -206,6 +206,23 @@ Size: 45198
 MD5sum: 6ef1ce418058f1d3653b3e758a6baa43
 SHA256: f745576c6f3dcc59132f6501e1be7a439e0fd979386bed3e3189950b4e7f6868
 
+Package: com.appleboy.center18
+Name: Center 18
+Description: Centro de control estilo iOS 18. Controles redondos que se pueden mover, agregar, quitar y agrandar, desde el panel o desde Configuración → Center 18. Páginas de música y conexiones, botón de apagado arriba y opción de vidrio o vidrio teñido. Dibujo propio de Apple Boy (no es de Apple). Para iOS 15 y 16. No va junto con Control 28, Center 27, Center 10, Center 11 ni Center 28.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.center10, com.appleboy.center11, com.appleboy.center27, com.appleboy.center28, com.appleboy.control28
+Icon: https://santinoazzaro15-bit.github.io/icons/center18.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 380
+Filename: ./debs/com.appleboy.center18_0.1.0_iphoneos-arm64.deb
+Size: 92992
+MD5sum: df5f30b8010347423f16317320281186
+SHA256: 71a7aa846f345c53c37efe9decf2b3ddf474d20c97f67d722ae399313b5e7848
+
 Package: com.appleboy.control28
 Name: Control 28
 Description: Centro de control de vidrio en dorado, negro y blanco. Conexiones, música con tapa, brillo, volumen, No molestar, linterna, captura de pantalla, modo oscuro y más, con accesos para prender y apagar tus tweaks de Apple Boy. Tocá el lápiz para mover, quitar o agregar controles. Tres estilos, transparencia y tamaño en Configuración → Control 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 15 y 16. No va junto con Center 10, Center 11 ni Center 28.
