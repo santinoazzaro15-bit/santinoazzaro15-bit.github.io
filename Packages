@@ -14,6 +14,22 @@ Size: 687138
 MD5sum: 0d0c00da042f1d3dc7c923cc9c96ea15
 SHA256: 232df56cb1a075d0a6638d953c480c711646d9ade1f537f5d3aaf84c6c179d01
 
+Package: com.appleboy.aod28
+Name: AoD 28
+Description: 0.3.0: hecho de nuevo. Al bloquear queda a la vista tu pantalla bloqueada, con tu fondo: se oscurece de a poco, baja el brillo y, si querés, se difumina; al despertarla hace lo contrario. La hora copia la que tenés (letra, largo, lugar y color), sólida o de Liquid Glass. El candado sale en Island Pro, Duo Island o Island ID; sin isla queda el loguito solo, arriba al medio. Ajustes en Configuración → AoD 28. El botón del costado la apaga del todo. En pantallas LCD gasta más batería que un iPhone con pantalla siempre encendida de fábrica. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/aod28.png
+Architecture: iphoneos-arm64
+Version: 0.3.0
+Installed-Size: 400
+Filename: ./debs/com.appleboy.aod28_0.3.0_iphoneos-arm64.deb
+Size: 85916
+MD5sum: ad7a31014024f7b04de11b1ff62df38f
+SHA256: aa66769ecc678f0b037c527e209ce991187861b6b606e278453a5d05435273d5
+
 Package: com.appleboy.bateria28
 Name: Batería 28
 Description: La batería en la isla, con el porcentaje y el tiempo que queda. Al tocarla se abre una tarjeta de vidrio en dorado, negro y blanco: cuánto dura y hasta qué hora, el dibujo de las últimas 12 horas, salud, ciclos, temperatura y consumo (si el iPhone deja leerlos), y un botón para el Ahorro de batería. Avisos propios al enchufar, con batería baja y con la carga completa. Usa la isla de Island Pro o de Duo Island; si no hay ninguna, pone una propia. Se ajusta en Configuración → Batería 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
