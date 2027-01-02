@@ -1514,6 +1514,23 @@ Size: 159964
 MD5sum: 59afc575e9ad1c3f533984d041f399c1
 SHA256: c28efa7c71bc9d3072713e6b3994ec070af44c021c9facec879b5cca7a7d2f44
 
+Package: com.appleboy.siriintelligence
+Name: Siri Intelligence
+Description: Siri con luces de colores en la isla o alrededor del notch. Dos modos: Siri AI (una burbuja de vidrio negro con un arco de luz de colores que se mueve con tu voz, en la isla o en el notch) y Apple Intelligence (un brillo que corre por el borde de la pantalla y abraza el notch). Doble toque en la barrita blanca de abajo (o en la barra de estado, a elección) abre Escribir a Siri, junto con Gestures Pro. También en la pantalla bloqueada. Spotlight tiene el mismo brillo y un botón para preguntarle a Siri lo que escribiste. Anda con Island Pro, con Duo Island o sin ninguna isla. Se elige qué aparece en Configuración al lado de "Siri y Buscar". Las respuestas son las de la Siri de tu iPhone: no trae la inteligencia artificial de Apple. Dibujos propios de Apple Boy; no es un producto de Apple.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.appleboy.siri28animation
+Icon: https://santinoazzaro15-bit.github.io/icons/siriintelligence.png
+Architecture: iphoneos-arm64
+Version: 0.3.0
+Installed-Size: 564
+Filename: ./debs/com.appleboy.siriintelligence_0.3.0_iphoneos-arm64.deb
+Size: 120336
+MD5sum: b515a8dd00ba2eb251602e0402630968
+SHA256: 49cf74f2256e4d2cdbc49addc2dd04175d53f7c7d780071a5452802b03a6e7e5
+
 Package: com.appleboy.standby28
 Name: StandBy 28
 Description: Convierte el iPhone en un reloj de mesa cuando está bloqueado, cargando y apoyado de costado (en horizontal). Tres pantallas que se cambian deslizando: widgets, tus fotos y relojes (cinco estilos, mantené apretado para cambiar el color). De noche se pone rojo y baja el brillo. Se ajusta en Configuración → StandBy 28. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
