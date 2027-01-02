@@ -481,6 +481,22 @@ Size: 190490
 MD5sum: 35c3b1dc51c2dd0fb1f8c4d0ea64450f
 SHA256: d8cd6131e572bb8136bfb4f25ac0012ffadbf4f33314b8dcfb6fa563c69b68f0
 
+Package: com.appleboy.homescreenedit
+Name: Home Screen Edit
+Description: Tres pantallas de inicio en un solo tweak: Home Screen 18, 26 y 27. Íconos propios en la versión 26 y en la 27, más los de tu iPhone, en normal, oscuro, blanco o del color que elijas; en 26 y 27 también transparentes, con terminación de vidrio, Dock y carpetas de vidrio. Cada una se personaliza por separado, con seis íconos de Siri para elegir. 0.2.0: paletita al editar el inicio. Mantené apretada la pantalla, tocá el pincel → Personalizar y cambiás el estilo y el color ahí mismo. También está en Configuración → Home Screen Edit. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/homescreenedit.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 2024
+Filename: ./debs/com.appleboy.homescreenedit_0.2.0_iphoneos-arm64.deb
+Size: 1534432
+MD5sum: d8a4a0fcb80006e47376ab14c5ba2b3c
+SHA256: a56ba2734eb0f8006a47c7e29eab530d889e9f2746702209cd44205c1b11a5fb
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
