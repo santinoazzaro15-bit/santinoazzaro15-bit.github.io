@@ -1443,3 +1443,20 @@ Size: 39290
 MD5sum: 3f28677f0d472d5662d209bb230ddb78
 SHA256: 152cf7d2ef36507616b5a8cf33dc72dc911d28bd873d77ff75bc2dd8a08b8816
 
+Package: com.appleboy.wallpaperedit27
+Name: Wallpaper Edit 27
+Description: Editor de fondos hecho desde cero, con el estilo que elijas: iOS 27, 26, 18, 17, 16 o 15. Muestra las colecciones de Apple que ya trae tu iPhone y suma fondos propios para cada estilo, también de Pride. Colecciones a las que les agregás archivos .tendies y fotos, les cambiás el nombre o las eliminás; fotos aleatorias, emojis y colores. En 26 y 27, escena espacial que se mueve al girar el iPhone (en pausa con el Ahorro de batería) y una hora de vidrio, sólida, con borde o con rayitas que se estira y se hace más fina o más gruesa. En 26 y 27, al deslizar la pantalla de bloqueo el borde es de vidrio y lo de atrás pasa por abajo. Está en Configuración → Wallpaper Edit 27. Diseño propio de Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.fondosvivos28, com.appleboy.tendiespro
+Icon: https://santinoazzaro15-bit.github.io/icons/wallpaperedit27.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 5516
+Filename: ./debs/com.appleboy.wallpaperedit27_0.2.0_iphoneos-arm64.deb
+Size: 4024856
+MD5sum: 195398bdcf0dd9579c3111d0271b185c
+SHA256: 3bb52c0c855032eca48ba7ae6aeb59a0329cbebfa6ec852f5113018f7a6b4549
+
