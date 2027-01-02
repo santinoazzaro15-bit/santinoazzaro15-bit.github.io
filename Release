@@ -7,10 +7,10 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: La repo de Apple Boy
 MD5Sum:
- d77da8e4ff8db572eb3e45fe858601cf 147657 Packages
- dfa64e1a89e2a85a51c42545519b0410 16306 Packages.gz
- fc9016c0227afcb710b25a86e69d7066 16479 Packages.bz2
+ abf37ab2ac60245f385ca8845bb33a60 149280 Packages
+ 9fd7eec144241febac89f42a0e2d4b73 16479 Packages.gz
+ 3ce859a6f53a9682d28cccec1b2b3967 16692 Packages.bz2
 SHA256:
- 209ff4c5c7ed9e0ceebf67b541958618b57bd6b757338567bb9f5cb1872dd9e8 147657 Packages
- 374af799eb94302af188fdc41dec5d71024adafaa12b9498e76bfbc34ebb8238 16306 Packages.gz
- 21c62fafa87fa8f07aea6290a4bf5f7db3d5a9a7a2ae60416bed3e1287a466a2 16479 Packages.bz2
+ 9eaa5c96dd2e7196e39e58e19d1380b0ca7b5e87ed24ebae5ac6c394366dc39b 149280 Packages
+ 597a56e5df303667c6a9eb4fc7d3d769585abb1767ed70970ed61a2d611eb7ec 16479 Packages.gz
+ 3f1f066914125c159279a6b460e7e740694d87188ca608a402d13fcadfc6b84e 16692 Packages.bz2
