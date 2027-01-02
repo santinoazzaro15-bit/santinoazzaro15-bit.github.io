@@ -514,6 +514,23 @@ Size: 1534432
 MD5sum: d8a4a0fcb80006e47376ab14c5ba2b3c
 SHA256: a56ba2734eb0f8006a47c7e29eab530d889e9f2746702209cd44205c1b11a5fb
 
+Package: com.appleboy.ipaddock
+Name: iPad Dock
+Description: El dock del iPad en el iPhone, con el motor que iOS ya trae adentro. Entran hasta 15 apps, muestra las apps recientes y aparece también adentro de las apps. El fondo puede ser Liquid Glass o de un color normal, claro u oscuro, con brillo y transparencia a elección. Trae multitarea como en el iPad (pantalla dividida y ventana encima), que se prende y se apaga. Se configura en Configuración → iPad Dock. Hecho por Apple Boy (no es de Apple). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.kdt.trollpad, com.tomaszpoliszuk.dockcontroller
+Icon: https://santinoazzaro15-bit.github.io/icons/ipaddock.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 252
+Filename: ./debs/com.appleboy.ipaddock_0.1.0_iphoneos-arm64.deb
+Size: 41652
+MD5sum: d9d8eade9ee973b05c0d484a802a93d6
+SHA256: d8614b8f79bead0df07e977989fd7489e1074704e5f0a20f927f78a12c6b2fb2
+
 Package: com.appleboy.island16
 Name: Island 16
 Description: Una isla negra arriba de la pantalla, diseño propio de Apple Boy (no es de Apple). Muestra la hora, se agranda al tocarla, con la carga, la música, las notificaciones y el botón de silencio. Para iOS 16.
