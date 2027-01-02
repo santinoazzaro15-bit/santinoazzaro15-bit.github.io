@@ -1461,6 +1461,23 @@ Size: 55318
 MD5sum: 75a1fc9dea5948b00cc6a702d5bdf4cb
 SHA256: d03a8a138efa77d24a993d25bd35c621dd7cb80d12be78946402e77b2b27e402
 
+Package: com.appleboy.superglass
+Name: Super Glass
+Description: Vidrio líquido en todas las apps y en el inicio, estilo iOS 26 o iOS 27: barras, botones, pestañas flotantes, buscador, interruptores, carteles, menús, teclado del Teléfono, Dock y Centro de control. Pantalla bloqueada y centro de notificaciones como en iOS 26 y 27: hora grande de vidrio, linterna y cámara de vidrio, avisos transparentes y el canto que dobla la imagen al deslizar. El borde dobla lo que hay atrás como una lupa. Elegís claro u oscuro y cuánta transparencia. Cada parte se prende y apaga en Configuración → Super Glass. Para iOS 16. Reemplaza a Interfaz 28, Glass 28 y Glass Definitor.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.interfaz28, com.appleboy.glass28, com.appleboy.glassdefinitor
+Icon: https://santinoazzaro15-bit.github.io/icons/superglass.png
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 336
+Filename: ./debs/com.appleboy.superglass_0.2.0_iphoneos-arm64.deb
+Size: 73422
+MD5sum: 437868fd4ea9d5a436c13a2ad4b3b811
+SHA256: a1567e412bff6a875c38bb579ec523d24c3483fbb36ebdd4f92cf08309188aa0
+
 Package: com.appleboy.switchpro
 Name: Switch Pro
 Description: El switch de silencio del costado hace lo que vos quieras. Elegís una acción para cada lado (y una segunda si querés): linterna, cámara, una app, un atajo, Siri, No molestar, ahorro de batería, Wi-Fi, modo oscuro, brillo, música, captura y más. El iPhone ya no se pone en silencio al moverlo ni muestra el cartel. Se configura en Configuración → Switch Pro. Diseño propio de Apple Boy (no es de Apple). Para iOS 15 y 16.
