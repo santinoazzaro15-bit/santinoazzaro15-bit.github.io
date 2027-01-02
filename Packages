@@ -1588,6 +1588,22 @@ Size: 147608
 MD5sum: 682a7c7b40e1505f86063d7947b84e93
 SHA256: 884f051535c8375d4be7171494654bf1d88096b03f9dda38e9082c1f4acd4369
 
+Package: com.appleboy.juegos28
+Name: Juegos 28
+Description: Todos tus juegos en una sola app. Encuentra solos los juegos que tenés instalados y los muestra en Inicio, Actividad, Biblioteca y Buscar. Seguí jugando desde donde quedaste, marcá favoritos, ordená por categoría, mirá cuánto jugás por día y a cada juego, sumá rachas y logros, y buscá juegos nuevos en App Store. El tiempo se cuenta desde el primer respring y queda solo en tu iPhone. Si tenés algún tweak de vidrio prendido, usa un estilo sólido como el de iOS 18 para abajo. Diseño e ícono propios de Apple Boy (no es de Apple ni usa Game Center). Para iOS 16.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate
+Icon: https://santinoazzaro15-bit.github.io/icons/juegos28.png
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Installed-Size: 528
+Filename: ./debs/com.appleboy.juegos28_0.2.1_iphoneos-arm64.deb
+Size: 147658
+MD5sum: d62ad4ba70db3e6531ab3a2ed95bf2ae
+SHA256: d6971a3065b3e7d2968c1d4f87166313f19bbde60be0cb764137aa4d58ef63d2
+
 Package: com.appleboy.logobateria28
 Name: Logo batería 28
 Description: 0.2.0: sin dorado, salvo un toque clarito en la punta si lo elegís, y apartado Liquid Glass. Cambia el logo de la batería de arriba por uno macizo, sin contorno, con el número adentro, al estilo de iOS 27. Se vacía con la carga, muestra un rayito al cargar y se pone verde, amarillo o rojo como siempre. En blanco y negro o con un toque dorado, y con vidrio si querés. Se ajusta en Configuración → Logo batería 28. Dibujo propio de Apple Boy (no es de Apple). Para iOS 16.
