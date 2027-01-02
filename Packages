@@ -420,6 +420,23 @@ Size: 42824
 MD5sum: 98c9d67577ee1c472a08b86ab0e2a184
 SHA256: 3acba436dcbf4a5c3de82fb19c9d392787f013b19270a1a50308a18311389af9
 
+Package: com.appleboy.gesturespro
+Name: Gestures Pro
+Description: La barrita y los gestos del iPhone X en los iPhone con botón de inicio, con el motor original de iOS: deslizás para arriba para ir a inicio, frenás a la mitad para ver las apps abiertas y deslizás la barrita para pasar de una app a otra. Mantener apretado el botón del costado abre Siri y el botón de inicio no hace nada. En la pantalla bloqueada suma los botones de linterna y cámara, con animaciones. La barra de estado es como la del iPhone X, con la hora a la izquierda y el porcentaje adentro de la batería. Todo se elige en Configuración → Gestures Pro. No cambia ningún archivo del sistema: si entrás sin jailbreak o lo borrás, el iPhone queda como antes. Salida de emergencia: ocho toques seguidos al botón de inicio lo apagan. Hecho por Apple Boy (no es de Apple). Para iOS 15 y 16. 0.3.2: se elige qué va entre el Dock y las apps: nada, los puntitos o Buscar. 0.3.1: Dock redondeado como el del iPhone X, y el teclado queda como el original del iPhone, sin el espacio de abajo del X (se elige en los ajustes). 0.3.0: hecho de nuevo con las mismas piezas que ya andan en un iPhone 8 con iOS 16.7: botones rápidos de Apple, Centro de control desde arriba a la derecha, barra de estado alta como la del iPhone X, pantalla bloqueada acomodada y esquinas redondas. Gracias a Little16, de zorth64 (GPL).
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.zorth64.little16, com.ryannair05.little12, com.ryannair05.gesturesxs, com.hius.halfipad, com.haoict.xgesture, com.dolboebvaibcode.fluidx
+Icon: https://santinoazzaro15-bit.github.io/icons/gesturespro.png
+Architecture: iphoneos-arm64
+Version: 0.3.2
+Installed-Size: 344
+Filename: ./debs/com.appleboy.gesturespro_0.3.2_iphoneos-arm64.deb
+Size: 43786
+MD5sum: 7d67fd3eee9a15e1a3d4e62720912970
+SHA256: 0dacbe354820ccc79cd549acd7f3fee23ed07260c7f7fa1f55471953dacbd82a
+
 Package: com.appleboy.glassdefinitor
 Name: Glass Definitor
 Description: Todo el sistema de vidrio y del color que elijas: apps, Ajustes, Siri, Centro de control, notificaciones, Dock, carpetas, teclado, carteles, barras e íconos. Viene en gris, con una paleta de colores, transparencia y tinte. Al tocar un color hace Respring. Se maneja en Configuración → Glass Definitor.
