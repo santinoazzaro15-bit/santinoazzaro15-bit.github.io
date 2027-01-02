@@ -1587,6 +1587,22 @@ Size: 30186
 MD5sum: 217710d918910bb4c39bd323b605813d
 SHA256: a0244b21877b99cb9aaaedf967bc5a3fafc25b6cf9dfafc81ab391aad941fe17
 
+Package: com.appleboy.morph18
+Name: Morph 18
+Description: Animaciones de abrir y cerrar apps al estilo de iOS 16, 17 o 18. Elegís el estilo, qué tan rápido abre y cierra, cuánto rebota y cuánto se mueve el inicio. Cambia al instante, sin Respring. Se maneja en Configuración → Morph 18.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://santinoazzaro15-bit.github.io/icons/morph18.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 216
+Filename: ./debs/com.appleboy.morph18_0.1.0_iphoneos-arm64.deb
+Size: 31260
+MD5sum: 8600901878155d7d41c49ef8226a0c6c
+SHA256: 2d8d7d3e3208b74915ce677d363c2984d69c9c46d07ec5bcd874340a117a1f41
+
 Package: com.appleboy.siri28
 Name: Siri 28
 Description: Una app para hablar en vivo, con el círculo y las luces de colores abajo de la pantalla. Cinco opciones: Siri normal, Siri AI (la Siri de siempre con las luces nuevas abajo), Claude, Gemini y ChatGPT. También se puede escribir. Para Claude, Gemini y ChatGPT hace falta poner tu propia API key adentro de la app. Diseño propio de Apple Boy (no es de Apple, Anthropic, Google ni OpenAI). Para iOS 16.
