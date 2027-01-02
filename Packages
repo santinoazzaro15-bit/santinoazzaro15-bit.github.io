@@ -191,6 +191,23 @@ Size: 92992
 MD5sum: df5f30b8010347423f16317320281186
 SHA256: 71a7aa846f345c53c37efe9decf2b3ddf474d20c97f67d722ae399313b5e7848
 
+Package: com.appleboy.center27
+Name: Center 27
+Description: Centro de control estilo iOS 26 y iOS 27 para iOS 15 y 16. Controles de vidrio, páginas (favoritos, música y conexiones) y botón de apagar arriba. Con el + movés, agrandás, quitás y agregás controles; también se ordenan desde Configuración → Center 27, donde se elige el estilo (26 o 27), vidrio claro u oscuro, transparencia y tamaño. Dibujo propio de Apple Boy (no es de Apple). No va junto con Control 28, Center 10, Center 11 ni Center 18.
+Maintainer: Apple Boy
+Author: Apple Boy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.appleboy.center10, com.appleboy.center11, com.appleboy.center18, com.appleboy.center28, com.appleboy.control28
+Icon: https://santinoazzaro15-bit.github.io/icons/center27.png
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 360
+Filename: ./debs/com.appleboy.center27_0.1.0_iphoneos-arm64.deb
+Size: 91732
+MD5sum: d3613a5f660b4790cf384e8d1d066057
+SHA256: 0cb6d7510464db08de9115a08111e70843a14bd5a0cd99af8556e6d76f5862c9
+
 Package: com.appleboy.demoloop
 Name: Demoloop
 Description: Una app que muestra un video en loop con el modelo de iPhone y el precio, como en la vidriera de un negocio. Si querés, se abre sola cada 45 segundos o cada el tiempo que elijas. Viene apagado. Todo se cambia adentro de la app. Para iOS 16.
